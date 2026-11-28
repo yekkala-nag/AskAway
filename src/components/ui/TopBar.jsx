@@ -21,6 +21,7 @@ import {
   getHubPageId
 } from '../../registry/curriculum.js';
 import { AskAwayLogo } from './AskAwayLogo.jsx';
+import { InstallButton } from './InstallButton.jsx';
 import { getSyncStatus, subscribeToSync, isConsented } from '../../services/sync.js';
 const AuthButton = lazy(() => import('./AuthButton.jsx').then(m => ({ default: m.AuthButton })));
 
@@ -429,6 +430,7 @@ export function TopBar({ activeTab, onSelectTab, onSearchOpen, onToggleSidebar, 
               fontFamily: 'inherit'
             }}>Ctrl+K</kbd>
           </button>
+          <InstallButton />
           <Suspense fallback={<span style={{ fontSize: '0.78rem', color: '#9CA3AF' }}>&nbsp;</span>}>
             <AuthButton />
           </Suspense>

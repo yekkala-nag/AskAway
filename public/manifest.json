@@ -1,0 +1,26 @@
+{
+  "name": "AskAway — Build, learn, and master the art of Generative AI.",
+  "short_name": "AskAway",
+  "description": "Build, learn, and master the art of Generative AI. Interactive laboratory and comprehensive curriculum covering production AI systems.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B0F19",
+  "background_color": "#F7F8FA",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
