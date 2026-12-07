@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Card, Button } from '../components/ui/Core.jsx';
+import { CodeBlock } from '../components/ui/Content.jsx';
 import { generateArtifact, generateImage } from './generation.js';
 import { loadAIConfig, saveAIConfig } from '../lib/aiKeyStore.js';
 
@@ -160,14 +161,40 @@ function ArtifactPreview({ type, artifact }) {
       </ol>
     );
   }
+  if (type === 'code') return <CodeBlock code={artifact.code} language="python" />;
+  if (type === 'graphs') {
+    const byId = Object.fromEntries(artifact.nodes.map((node) => [node.id, node]));
+    return (
+      <svg viewBox="0 0 100 100" width="100%" role="img" aria-label={`Generated graph: ${artifact.title}`}
+        style={{ display: 'block', background: '#FAFBFC', border: '1px solid #E5E7EB', borderRadius: '10px' }}>
+        {artifact.edges.map((edge, index) => {
+          const a = byId[edge.from];
+          const b = byId[edge.to];
+          if (!a || !b) return null;
+          return <line key={`${edge.from}-${edge.to}-${index}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="#9CA3AF" strokeWidth="0.7" markerEnd="url(#gs-arrow)" />;
+        })}
+        <defs>
+          <marker id="gs-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#9CA3AF" />
+          </marker>
+        </defs>
+        {artifact.nodes.map((node) => (
+          <g key={node.id}>
+            <circle cx={node.x} cy={node.y} r="5.5" fill="#EFF8F8" stroke="#3A9B9F" strokeWidth="0.8" />
+            <text x={node.x} y={node.y + 10.5} textAnchor="middle" fontSize="3.6" fill="#1A1D26">{node.label}</text>
+          </g>
+        ))}
+      </svg>
+    );
+  }
   if (type === 'simulations') return <SimulationPreview key={JSON.stringify(artifact)} artifact={artifact} />;
   return <AnimationPreview key={JSON.stringify(artifact)} artifact={artifact} />;
 }
 
-export default function CreationStudio() {
+export default function CreationStudio({ types = OUTPUT_TYPES }) {
   const stored = loadAIConfig();
   const freellmapi = stored.apiKey.startsWith('freellmapi-');
-  const [type, setType] = useState('images');
+  const [type, setType] = useState(types[0]?.id || 'images');
   const [requirements, setRequirements] = useState('');
   const [apiKey, setApiKey] = useState(stored.apiKey);
   const [endpoint, setEndpoint] = useState(
@@ -210,7 +237,7 @@ export default function CreationStudio() {
       </div>
 
       <div role="group" aria-label="Output type" style={{ display: 'flex', gap: '8px', overflowX: 'auto', paddingBottom: '12px' }}>
-        {OUTPUT_TYPES.map((item) => (
+        {types.map((item) => (
           <button
             key={item.id}
             type="button"
@@ -282,7 +309,7 @@ export default function CreationStudio() {
             The API key is saved only in this browser (localStorage) and is sent from your browser to the endpoint you configure. Use a trusted HTTPS endpoint; compatible providers must allow browser requests.
           </p>
           <Button onClick={handleGenerate} disabled={generating || !requirements.trim() || !apiKey.trim()} loading={generating}>
-            {generating ? 'Generating…' : `Generate ${OUTPUT_TYPES.find((item) => item.id === type)?.label}`}
+            {generating ? 'Generating…' : `Generate ${types.find((item) => item.id === type)?.label}`}
           </Button>
           {error && <div role="alert" style={{ color: '#B42318', fontSize: '0.78rem', lineHeight: 1.5 }}>{error}</div>}
         </div>
@@ -290,7 +317,7 @@ export default function CreationStudio() {
         <div aria-live="polite" style={{ minWidth: 0 }}>
           {!artifact && !generating && (
             <div style={{ minHeight: '250px', display: 'grid', placeContent: 'center', textAlign: 'center', padding: '20px', border: '1px dashed #D1D5DB', borderRadius: '12px', color: '#6B7280' }}>
-              <span style={{ fontSize: '2rem' }} aria-hidden="true">{OUTPUT_TYPES.find((item) => item.id === type)?.icon}</span>
+              <span style={{ fontSize: '2rem' }} aria-hidden="true">{types.find((item) => item.id === type)?.icon}</span>
               <strong style={{ marginTop: '8px', color: '#374151' }}>Your generated output appears here</strong>
               <span style={{ marginTop: '4px', fontSize: '0.76rem' }}>Describe the result you need, configure a compatible API, then generate.</span>
             </div>

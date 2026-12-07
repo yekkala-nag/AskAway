@@ -51,7 +51,7 @@ export const UMBRELLA_TOPICS = [
     icon: "🤖",
     color: "#F0A89A",
     dark: "#C47A6A",
-    tabs: ["agt_found_hub", "agt_safety_hub", "agt_multi_hub", "agt_prod_hub", "fiveassets", "redesign", "projectprepframework", "agentplanner", "agenthitl", "agentcontrolplane", "agentlifecycle", "agenta2a", "agentsandbox", "agentevals", "handoffwatch", "verifiedpipes", "codingevals", "claudecode100", "typedagentgate", "agentpairprogramming", "vibecode", "specdriven", "agentflywheel", "beadsplanning", "swarmcoord", "launchharden", "aifoundations", "buildfirstagent", "deploysecureagents", "advancedagenttopics", "agentsastools", "toolcalling", "agenttasks", "agentmemory", "cliagent", "codingagentsnonprog", "multiagent", "multiagentcoord", "modelrouting", "decision_layer", "langchain", "langgraph", "frameworkcompare", "agentdebugging", "agentscale", "modeldeploy", "aiproductbuilder", "mcpclient", "agentsdk", "loopengineering", "agenticsoftwarefactory", "finassistproject", "zerocostmultiagent", "capstone2", "functionalscars", "refactorhealth", "agentcreativity", "agentorgchart", "synasyncagent", "agentpatterns", "agentuisupply", "interviewmindset"]
+    tabs: ["agt_found_hub", "agt_safety_hub", "agt_multi_hub", "agt_prod_hub", "fiveassets", "redesign", "projectprepframework", "agentplanner", "agenthitl", "agentcontrolplane", "agentlifecycle", "agenta2a", "agentsandbox", "agentevals", "handoffwatch", "verifiedpipes", "codingevals", "claudecode100", "typedagentgate", "agentpairprogramming", "vibecode", "specdriven", "agentflywheel", "beadsplanning", "swarmcoord", "launchharden", "aifoundations", "buildfirstagent", "chatbotsteps", "agentbuild8", "agentvsworkflow", "deploysecureagents", "advancedagenttopics", "agentsastools", "toolcalling", "agenttasks", "agentmemory", "cliagent", "codingagentsnonprog", "multiagent", "multiagentcoord", "modelrouting", "decision_layer", "langchain", "langgraph", "frameworkcompare", "agentdebugging", "agentscale", "modeldeploy", "aiproductbuilder", "mcpclient", "agentsdk", "loopengineering", "agenticsoftwarefactory", "finassistproject", "zerocostmultiagent", "capstone2", "functionalscars", "refactorhealth", "agentcreativity", "agentorgchart", "synasyncagent", "agentpatterns", "agentuisupply", "interviewmindset"]
   },
   {
     id: "hands_on_projects",
@@ -572,6 +572,14 @@ export const TABS_REGISTRY = [
     component: lazy(() => import("../graphragSystem1/GraphRagSystem1Tab.jsx"))
   },
   {
+    id: "enhancements",
+    label: "Enhancements",
+    umbrellaId: "rag_architecture",
+    category: "RAG Systems",
+    icon: "✨",
+    component: lazy(() => import("../enhancements/EnhancementsTab.jsx"))
+  },
+  {
     id: "temporalgraphrag",
     label: "Temporal Graph RAG: Facts With Dates",
     umbrellaId: "rag_architecture",
@@ -910,6 +918,30 @@ export const TABS_REGISTRY = [
     category: "Agents & Frameworks",
     icon: "🛠️",
     component: lazy(() => import("../buildFirstAgent/BuildFirstAgentTab.jsx"))
+  },
+  {
+    id: "chatbotsteps",
+    label: "10 Steps: AI Chatbot Agent",
+    umbrellaId: "agents_frameworks",
+    category: "Agents & Frameworks",
+    icon: "🔟",
+    component: lazy(() => import("../chatbotAgentSteps/ChatbotAgentStepsTab.jsx"))
+  },
+  {
+    id: "agentbuild8",
+    label: "How to Build an AI Agent: 8 Steps",
+    umbrellaId: "agents_frameworks",
+    category: "Agents & Frameworks",
+    icon: "🧭",
+    component: lazy(() => import("../agentBuild8/AgentBuild8Tab.jsx"))
+  },
+  {
+    id: "agentvsworkflow",
+    label: "AI Agent vs AI Workflow",
+    umbrellaId: "agents_frameworks",
+    category: "Agents & Frameworks",
+    icon: "🔀",
+    component: lazy(() => import("../agentVsWorkflow/AgentVsWorkflowTab.jsx"))
   },
   {
     id: "deploysecureagents",

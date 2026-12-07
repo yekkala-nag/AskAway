@@ -1,4 +1,4 @@
-const CHAT_TYPES = {
+export const CHAT_TYPES = {
   tables: {
     instruction: 'Return a useful table with a concise title, 2-6 column names, and 2-12 rows. Every row must have exactly one string value per column.',
     validate: (value) => (
@@ -49,6 +49,28 @@ const CHAT_TYPES = {
         variable.initialValue >= variable.min &&
         variable.initialValue <= variable.max
       ))
+    ),
+  },
+  code: {
+    instruction: 'Return a JSON object with a single "code" key whose value is only Python code solving the request, with no prose, markdown, or backticks.',
+    validate: (value) => (
+      isRecord(value) &&
+      typeof value.code === 'string' &&
+      value.code.trim().length > 0
+    ),
+  },
+  graphs: {
+    instruction: 'Return a directed graph with a concise title, 3-10 nodes and 2-20 edges. Each node has "id", "label", "x" (0-100) and "y" (0-100). Each edge has "from" and "to" matching node ids.',
+    validate: (value) => (
+      isRecord(value) &&
+      isNonEmptyString(value.title) &&
+      Array.isArray(value.nodes) &&
+      value.nodes.length >= 3 &&
+      value.nodes.length <= 10 &&
+      value.nodes.every((n) => isRecord(n) && isNonEmptyString(n.id) && isNonEmptyString(n.label) && Number.isFinite(n.x) && Number.isFinite(n.y)) &&
+      Array.isArray(value.edges) &&
+      value.edges.length >= 2 &&
+      value.edges.every((e) => isRecord(e) && isNonEmptyString(e.from) && isNonEmptyString(e.to))
     ),
   },
   animations: {
