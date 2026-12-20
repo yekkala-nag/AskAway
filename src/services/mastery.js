@@ -19,11 +19,18 @@ function broadcast() {
   if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent(EVENT_NAME));
 }
 
+// Module-level cache: read localStorage once, serve reads from memory
+let _storeCache = null;
+let _storeLoaded = false;
+
 function load() {
   if (typeof window === 'undefined') return {};
+  if (_storeLoaded) return _storeCache;
+  _storeLoaded = true;
+  let store = {};
   try {
     const raw = localStorage.getItem(KEY_V2);
-    if (raw) return JSON.parse(raw);
+    if (raw) store = JSON.parse(raw);
   } catch (e) { /* corrupt → rebuild below */ }
   // One-time migration from v1 manual toggles
   let migrated = {};
@@ -37,7 +44,14 @@ function load() {
       localStorage.setItem(KEY_V2, JSON.stringify(migrated));
     }
   } catch (e) { /* noop */ }
-  return migrated;
+  _storeCache = { ...store, ...migrated };
+  return _storeCache;
+}
+
+/** Force a reload from localStorage (after external writes or tests). */
+export function invalidateCache() {
+  _storeLoaded = false;
+  _storeCache = null;
 }
 
 function persist(store) {

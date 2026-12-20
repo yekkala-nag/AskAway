@@ -1,0 +1,4532 @@
+{
+  "_meta": {
+    "description": "AskAway search metadata — one record per tab. Hand-editable; rerun scripts/build-search-index.mjs to add new tabs (existing keys are preserved unless --force).",
+    "schema": "{ id, title, module, category?, tags[], aliases[], summary, body?, related[], rank? } — rank (number, e.g. 1.4) is an optional search score multiplier for canonical tabs",
+    "count": 226
+  },
+  "records": [
+    {
+      "id": "activelearn",
+      "title": "Active Learning",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "active learning",
+        "annotation",
+        "uncertainty"
+      ],
+      "aliases": [],
+      "summary": "No exception is thrown — the model sounds right, so the bad answer is embedded back into the vector store as 'ground truth'.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenta2a",
+      "title": "A2A & Agent Mesh",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "a2a",
+        "agent to agent",
+        "supervisor",
+        "mesh",
+        "handoff chain",
+        "mcp",
+        "blackboard",
+        "registry"
+      ],
+      "aliases": [],
+      "summary": "Chain costs n−1 messages, star 2n, mesh n(n−1)/2 — plus discovery and version skew. Supervisor by default; A2A peers with a pinned registry; chains only for stable flows.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentcontrolplane",
+      "title": "The Agent Control Plane",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "control plane",
+        "planning plane",
+        "execution plane",
+        "action proposal",
+        "consequence tier",
+        "authority vs capability",
+        "approval bound to digest",
+        "audit ledger",
+        "untrusted content quarantine"
+      ],
+      "aliases": [],
+      "summary": "The Control Plane: Permission to Act Is Not the Same as Ability to Act",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentcreativity",
+      "title": "Agent Creativity: Novelty + Impact",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agent creativity",
+        "self novelty",
+        "human novelty",
+        "impact score",
+        "feasibility gate",
+        "explore exploit",
+        "novelty rubric",
+        "dual optimization"
+      ],
+      "aliases": [],
+      "summary": "A solution counts as creative only when it is both new and good. Track self-novelty, human-novelty, normalized impact, and a feasibility gate — then explore early and exploit late.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentdebugging",
+      "title": "AI Agent Debugging",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "debugging",
+        "tool errors",
+        "traces",
+        "inspection"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentevals",
+      "title": "Agent Evals & Red-Teaming",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agent evals",
+        "tau bench",
+        "pass^k",
+        "red team",
+        "prompt injection",
+        "jailbreak",
+        "goal drift",
+        "refusal"
+      ],
+      "aliases": [],
+      "summary": "Single-run pass rates lie: p=0.8 becomes 0.51 at k=3. Four attacks probe injection, exfiltration, drift and jailbreak. Ship needs consistency AND hardness.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentfanout",
+      "title": "Retrieval Under Agent Fan-Out",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "agent fan-out",
+        "retrieval load",
+        "latency stacking",
+        "stale context",
+        "relevance drift",
+        "unified retrieval",
+        "vespa",
+        "concurrency"
+      ],
+      "aliases": [],
+      "summary": "Retrieve→reason→reformulate→retrieve: 200 agents become 800 freshness-sensitive QPS. Latency stacks per hop, caches serve fast-wrong, reformulations drift. Bigger DBs don't fix validity problems.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentguardrails",
+      "title": "Architectural Guardrails for Agents",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "agent guardrails",
+        "lethal trifecta",
+        "indirect prompt injection",
+        "action selector",
+        "plan then execute",
+        "code then execute",
+        "dual agent",
+        "map reduce isolation",
+        "context minimization",
+        "untrusted content",
+        "recipient hijack",
+        "quarantined reader",
+        "prompt injection",
+        "jailbreak",
+        "injection defense"
+      ],
+      "aliases": [],
+      "summary": "Who is allowed to be wrong",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenthitl",
+      "title": "Human-in-the-Loop Gates",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "human in the loop",
+        "hitl",
+        "approval gate",
+        "autonomy ladder",
+        "escalation",
+        "audit",
+        "risk score"
+      ],
+      "aliases": [],
+      "summary": "A 0–9 risk score picks L1 supervised, L2 bounded, or L3 audited autonomy. Four gates cover every act; audit logs all of them — but audit can't un-send, so pair it with gates.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenticparsing",
+      "title": "Agentic Parsing Dispatcher",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "agentic parsing",
+        "dispatcher",
+        "pdf nature",
+        "docling",
+        "fitz",
+        "easyocr",
+        "pick richer",
+        "brick 1"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenticrag",
+      "title": "Agentic RAG Loop",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "agentic rag",
+        "react loop",
+        "multi-step search",
+        "let the agent search",
+        "openai agents sdk",
+        "14",
+        "tools",
+        "trace"
+      ],
+      "aliases": [],
+      "summary": "Attending Berlin conference. Can I book official hotel above cap, and what approval is needed?",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenticsoftwarefactory",
+      "title": "Agentic Software Factory",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agentic software factory",
+        "autonomous agents",
+        "async automation",
+        "agent harness",
+        "continual learning",
+        "specification",
+        "verification",
+        "background agents",
+        "factory hierarchy"
+      ],
+      "aliases": [],
+      "summary": "A software factory combines an agent harness, durable project context, triggers that start work without you, and loops that improve from run evidence. You own specification and verification; implementation can proceed…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenticuiworkflow",
+      "title": "Agentic UI: Analytics in the Inbox",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "agentic ui",
+        "email workflow",
+        "no code automation",
+        "purchase order parsing",
+        "wagner whitin",
+        "lot sizing",
+        "demand planning",
+        "optimization endpoint",
+        "csv attachment"
+      ],
+      "aliases": [],
+      "summary": "Agentic UI: Put the Analytics Where Users Already Work",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentlifecycle",
+      "title": "Agent Development Lifecycle",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agent lifecycle",
+        "double loop learning",
+        "behavioral contract",
+        "consumer driven contract",
+        "shadow mode",
+        "pass at k",
+        "review capacity",
+        "promotion gate",
+        "verification vs validation"
+      ],
+      "aliases": [],
+      "summary": "More attempts push the two measures apart",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentmemory",
+      "title": "Agent Memory: Short & Long-Term",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agent memory",
+        "short-term memory",
+        "long-term memory",
+        "conversation buffer",
+        "summarization",
+        "vector store memory",
+        "episodic",
+        "semantic",
+        "procedural",
+        "memory poisoning",
+        "memory lifecycle",
+        "forgetting"
+      ],
+      "aliases": [],
+      "summary": "How agents remember within a conversation and across them: the context window as working memory, external stores as long-term memory, and the write/retrieve/forget discipline that keeps both honest.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentobservability",
+      "title": "Agent Observability: Traces, Spans, Alerts",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "agent observability",
+        "trace waterfall",
+        "span inspection",
+        "duplicate spans",
+        "runaway loops",
+        "trace sampling",
+        "retention tiers",
+        "privacy rules",
+        "alert thresholds"
+      ],
+      "aliases": [],
+      "summary": "Agent Observability: When Failures Are Built to Look Like Success",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentorgchart",
+      "title": "AI Org Chart: Hire, Don't Prompt",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "org chart",
+        "ai hires",
+        "worker role responsibility",
+        "one desk per agent",
+        "kanban workflow",
+        "review economics",
+        "accountability",
+        "role tightness"
+      ],
+      "aliases": [],
+      "summary": "Give every agent a seat, a written remit, and one owner per outcome. A person sits at the top, work flows through one board, and the cheapest defect is caught in the spec.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentpairprogramming",
+      "title": "How to Work with AI Coding Agents",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "ai coding agents",
+        "pair programming",
+        "task decomposition",
+        "test-driven",
+        "context injection",
+        "vibe coding",
+        "human in the loop",
+        "token optimization",
+        "token savings",
+        "/compact",
+        "cache read",
+        "input output tokens",
+        "batch commands",
+        "scoped prompts"
+      ],
+      "aliases": [],
+      "summary": "How to Work with AI Coding Agents",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentpatterns",
+      "title": "Agent Architecture Patterns",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "react loop",
+        "sequential pipeline",
+        "adaptive router",
+        "supervisor worker",
+        "reflection loop",
+        "autonomous swarm",
+        "context engineering",
+        "state projection",
+        "prompt caching",
+        "trajectory metrics",
+        "circuit breaker"
+      ],
+      "aliases": [],
+      "summary": "Use it when",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentplanner",
+      "title": "Agent Planning Patterns",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "planner",
+        "react",
+        "plan execute",
+        "reflexion",
+        "tree of thoughts",
+        "step cap",
+        "stall detection",
+        "verifier"
+      ],
+      "aliases": [],
+      "summary": "ReAct explores, Plan-Execute parallelises, Reflexion retries, Tree-of-Thoughts votes. The pattern is a cost decision; guardrails (caps, stall detection, external verifiers) are non-negotiable.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentsandbox",
+      "title": "Agent Sandboxing & Tool Safety",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "sandbox",
+        "tool safety",
+        "deny by default",
+        "confused deputy",
+        "idempotency",
+        "secrets broker",
+        "gvisor",
+        "firecracker"
+      ],
+      "aliases": [],
+      "summary": "T0 read-only up to T3 break-glass. Tool output is data, never instruction. Secrets are brokered 5-minute creds the model never sees. Mutations carry idempotency keys.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentsastools",
+      "title": "Agents as Tools",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agents as tools",
+        "sub-agents",
+        "tool calling"
+      ],
+      "aliases": [],
+      "summary": "Automation Boundary Matrix: What to Automate vs Keep Manual",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentscale",
+      "title": "High-Scale Agent Systems",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "high-scale",
+        "millions requests",
+        "production"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentsdk",
+      "title": "Agents SDK: Handoffs & Tools",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agents sdk",
+        "handoff",
+        "triage",
+        "agents as tools",
+        "orchestrator",
+        "openai agents",
+        "streamlit"
+      ],
+      "aliases": [],
+      "summary": "Triage nurse routes to weather/air-quality specialists via transfer_to_* functions; custom handoffs add names, callbacks, Pydantic inputs; orchestrator merges both via as_tool(). Trace dashboard arbitrates.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agenttasks",
+      "title": "11 Agent Task Archetypes",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "agent tasks",
+        "archetypes",
+        "worktree",
+        "evaluation",
+        "task planning"
+      ],
+      "aliases": [],
+      "summary": "HTML Test Report Verification Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agentuisupply",
+      "title": "Agentic UI & Supply-Chain Risk",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "supply chain",
+        "agentic ui",
+        "skill marketplace",
+        "plugin security",
+        "indirect prompt injection",
+        "tool descriptor",
+        "memory poisoning",
+        "typosquat",
+        "provenance",
+        "capability sandbox",
+        "quarantine reader",
+        "ui redressing",
+        "supply-chain report"
+      ],
+      "aliases": [],
+      "summary": "Scanner evasion is the new normal",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agt_found_hub",
+      "title": "Agent Foundations",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "assets",
+        "tools",
+        "prep",
+        "process"
+      ],
+      "aliases": [],
+      "summary": "Before autonomy: assets, prep, tools, and knowing what you're building.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agt_multi_hub",
+      "title": "Multi-Agent & Frameworks",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "orchestration",
+        "a2a",
+        "langchain",
+        "langgraph",
+        "mcp"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agt_prod_hub",
+      "title": "Agents in Production",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "cli",
+        "pair programming",
+        "scale",
+        "product"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "agt_safety_hub",
+      "title": "Planning & Safety",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "planners",
+        "hitl",
+        "sandboxes",
+        "evals",
+        "gates"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aiarchdecisions",
+      "title": "AI Architecture Decisions",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "rag vs fine-tuning",
+        "agent vs workflow",
+        "tool calling",
+        "code execution",
+        "mcp",
+        "embedding drift",
+        "typesafe ai",
+        "jev",
+        "architecture decisions"
+      ],
+      "aliases": [],
+      "summary": "AI Architecture Decisions — RAG vs Fine-Tune, Agent vs Workflow, Tool Calling",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aidataplat",
+      "title": "AI-Native Data Platform",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "data platform",
+        "ai-native",
+        "bigquery"
+      ],
+      "aliases": [],
+      "summary": "An AI agent is an autonomous system that perceives its environment, makes decisions, and takes concrete actions to achieve a goal.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aigap",
+      "title": "Bridging the AI Gap",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "ai understanding gap",
+        "ai adoption",
+        "show don't tell",
+        "context engineering",
+        "skeptic",
+        "red team prompt",
+        "grounding",
+        "reconciliation",
+        "verifiable wins",
+        "anti-hype",
+        "guardrails",
+        "micro-wins"
+      ],
+      "aliases": [],
+      "summary": "The Trojan-horse demo",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aigentools",
+      "title": "AI Generation Tools",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "image generation",
+        "text to image",
+        "ai workflows",
+        "simulators",
+        "animations",
+        "tables",
+        "dall-e",
+        "midjourney",
+        "stable diffusion",
+        "runway",
+        "context engineering",
+        "jev",
+        "world models"
+      ],
+      "aliases": [],
+      "summary": "Generate — Images, Workflows, Tables, Animations, Simulators",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aiharness",
+      "title": "AI Harness & Training Loops",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "ai harness",
+        "training loops",
+        "transformer architecture",
+        "kv cache",
+        "gqa",
+        "rlhf",
+        "dpo",
+        "gradient descent",
+        "chinchilla",
+        "flash attention",
+        "evals",
+        "failure modes"
+      ],
+      "aliases": [],
+      "summary": "Comprehensive interactive reference for understanding how AI systems are architected, connected, and orchestrated — from raw tensors and transformer layers to training loops, backprop dynamics, and production serving…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aiharnessquality",
+      "title": "AI Quality & Harnesses",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "ai harnesses",
+        "null returns",
+        "coding agents",
+        "guardrails",
+        "pipeline returns",
+        "output verification",
+        "truthful ai",
+        "abstention",
+        "confidence scoring"
+      ],
+      "aliases": [],
+      "summary": "AI Quality — Harnesses, Null Returns, and Coding Agent Value",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ailearning",
+      "title": "Learn Faster with AI",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "ai learning",
+        "voice exploration",
+        "reusable skills",
+        "spaced repetition",
+        "active recall",
+        "forgetting curve",
+        "triage filter",
+        "study planner"
+      ],
+      "aliases": [],
+      "summary": "A four-part loop for turning confusion into durable skill: map where you stand, talk through the messy start, package repeatable methods as reusable skills, and lock gains in with spaced recall.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aimoralagency",
+      "title": "AI Alignment & Moral Agency",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "moral agency",
+        "ai alignment",
+        "caring",
+        "functional caring",
+        "experiential caring",
+        "constitutional ai",
+        "qualia",
+        "consciousness",
+        "ethics"
+      ],
+      "aliases": [],
+      "summary": "AI Alignment & Moral Agency: Does AI Need to Be Conscious to Care?",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aiproductbuilder",
+      "title": "AI Product Builder",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "product builder",
+        "prd",
+        "cursorrules",
+        "architecture",
+        "system spec"
+      ],
+      "aliases": [],
+      "summary": "Vibe Coding Iteration Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "airoadmap",
+      "title": "AI Engineer Roadmap",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "ai engineer roadmap",
+        "roadmap.sh",
+        "learning path",
+        "stages",
+        "week planner",
+        "home",
+        "start here",
+        "career path"
+      ],
+      "aliases": [],
+      "summary": "Animated flow follows the learning order. Below, each stage expands into clickable, mastery-aware topics.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aitestdatabottleneck",
+      "title": "AI Test Data Bottleneck",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "test data",
+        "synthetic data",
+        "bottleneck"
+      ],
+      "aliases": [],
+      "summary": "4 Modern TDM Design Principles & GitHub Actions API Integration",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "aiusecases",
+      "title": "3 Enterprise AI Use Cases",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "3 ai use cases",
+        "beyond chatbot",
+        "feature engineering",
+        "text embeddings",
+        "lead scoring",
+        "unstructured data",
+        "enterprise ai"
+      ],
+      "aliases": [],
+      "summary": "Unstructured text becomes structured features, embeddings, and scored priorities.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "amplifyexpert",
+      "title": "Amplify the Expert (RAG Manifesto)",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "amplify the expert",
+        "manifesto",
+        "enterprise rag",
+        "two camps",
+        "deterministic dispatch",
+        "relational"
+      ],
+      "aliases": [],
+      "summary": "Enterprise RAG that mirrors trusted expert method (keywords → TOC → cited answers) instead of opaque vectors. Four conditions decide fit; three disciplines and six positions follow mechanically.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "archconcepts",
+      "title": "Architecture Concepts",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "architecture",
+        "transformer",
+        "attention",
+        "foundations",
+        "latent space",
+        "embeddings",
+        "tensor",
+        "tensors",
+        "tensor operations"
+      ],
+      "aliases": [],
+      "summary": "Mixture of Experts — Sparse Routing",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "byol",
+      "title": "BYOL Self-Supervised Learning",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "bootstrap your own latent",
+        "byol",
+        "self-supervised learning",
+        "grill et al",
+        "deepmind",
+        "ema",
+        "no negative pairs",
+        "online target network"
+      ],
+      "aliases": [],
+      "summary": "Two augmented views, two networks, zero negative pairs: the online net predicts, the target net drifts slowly behind.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "capstone1",
+      "title": "Capstone 1: RAG Chatbot",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "capstone",
+        "boss fight",
+        "rag chatbot",
+        "portfolio",
+        "loop 1",
+        "synthesis"
+      ],
+      "aliases": [],
+      "summary": "Loop 1 synthesis: one PDF in, grounded cited answers out, wrapped in a simple UI — with measured retrieval and written-down unit math. Portfolio piece #1.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "capstone2",
+      "title": "Capstone 2: Research Agents",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "capstone",
+        "boss fight",
+        "multi-agent report",
+        "token dashboard",
+        "kill drill",
+        "loop 2",
+        "synthesis"
+      ],
+      "aliases": [],
+      "summary": "Loop 2 synthesis: a multi-agent system that researches any topic, writes a cited report, and logs every token to a dashboard — then survives a kill-drill. Portfolio piece #2.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "capstone3",
+      "title": "Capstone 3: Save the Pipeline",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "capstone",
+        "boss fight",
+        "rescue",
+        "sla",
+        "postmortem",
+        "loop 3",
+        "synthesis"
+      ],
+      "aliases": [],
+      "summary": "Loop 3 synthesis: inherit a hallucinating, expensive agent pipeline. Measure it, guard it, cheapen it, ground it — then hold SLAs for a week with evidence. Portfolio piece #3.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "classicalml",
+      "title": "Classical ML Tools",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "classical ml",
+        "scikit-learn",
+        "xgboost"
+      ],
+      "aliases": [],
+      "summary": "Six Reasons for Classical ML",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "claudecode100",
+      "title": "Solving 100+ Tasks with Claude Code",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "claude code",
+        "100 tasks",
+        "sub-agents",
+        "worktree",
+        "git worktree",
+        "task triage",
+        "task bifurcation",
+        "html report",
+        "verification report",
+        "linear",
+        "slack bot",
+        "autonomous coding"
+      ],
+      "aliases": [],
+      "summary": "Solving 100+ Tasks with Claude Code & Sub-Agents",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "cliagent",
+      "title": "Local CLI Agents",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "cli agent",
+        "ollama",
+        "python",
+        "subprocess",
+        "qwen"
+      ],
+      "aliases": [],
+      "summary": "Terminal in, tool calls out, observations back: the whole loop runs on a local model runtime.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "codingagentsnonprog",
+      "title": "Non-Prog Coding Agents",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "coding agents",
+        "non-programmers",
+        "no-code"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "codingevals",
+      "title": "Coding-Agent Evals: Evaluate the Work",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "coding agents",
+        "executable contracts",
+        "six layers",
+        "trial statistics",
+        "swe-bench",
+        "terminal-bench",
+        "hidden tests",
+        "anthropic evals"
+      ],
+      "aliases": [],
+      "summary": "Agent ≠ model: seven parts, one system score. Executable contracts admit many valid patches; six layers beat pass-rate worship; non-determinism is statistics; open-ended work gets PO simulators.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "companybrain",
+      "title": "Company Brain Layer",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "company brain",
+        "knowledge graph",
+        "enterprise"
+      ],
+      "aliases": [],
+      "summary": "Multi-Index Projections",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "completepipeline",
+      "title": "Complete 12-Step RAG Pipeline",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "complete pipeline",
+        "12 steps",
+        "ingestion",
+        "indexing",
+        "retrieval",
+        "generation",
+        "live simulation",
+        "infographic",
+        "toggle steps"
+      ],
+      "aliases": [],
+      "summary": "All 12 steps across ingestion, indexing, retrieval, generation and check — toggle any step off and watch precision, recall, faithfulness, latency and cost move. Deterministic, animated, honest about what each skip costs.",
+      "related": [],
+      "kind": "simulator"
+    },
+    {
+      "id": "contextgraph",
+      "title": "Context Graph Memory",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "context graph",
+        "memory",
+        "state"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "contextlimits",
+      "title": "1M Context Limits & Working Memory",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "1m context window",
+        "working memory",
+        "bapo model",
+        "microsoft research",
+        "variable tracking",
+        "bapo hard",
+        "bapo easy"
+      ],
+      "aliases": [],
+      "summary": "A million-token window with a handful of working variables: hard tasks decay to guessing unless engineered around.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "costtollbooth",
+      "title": "Token Economics: The Cost Tollbooth",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "token cost",
+        "cache pricing",
+        "prompt caching",
+        "conversation replay",
+        "cache windows",
+        "token trimming",
+        "cost ladder",
+        "price tiers",
+        "deterministic cost math"
+      ],
+      "aliases": [],
+      "summary": "To think, or not to think",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "crossdocjoins",
+      "title": "Cross-Document Table Joins",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "cross-doc joins",
+        "schema alignment",
+        "column mapping",
+        "unified schedule",
+        "validity join",
+        "corpus aggregate"
+      ],
+      "aliases": [],
+      "summary": "prime_annuelle and premium_amount are the same column in different costumes. Harvest columns, propose mappings with confidence, confirm ambiguity by human, join on validity — then SUM works across contracts.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ctx_craft_hub",
+      "title": "Context Craft",
+      "module": "context_memory",
+      "category": "Context & Memory Engineering",
+      "tags": [
+        "curation",
+        "hallucination",
+        "measurement",
+        "vagueness"
+      ],
+      "aliases": [],
+      "summary": "The model is only as good as the context you give it — craft it deliberately.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ctx_long_hub",
+      "title": "Long Context",
+      "module": "context_memory",
+      "category": "Context & Memory Engineering",
+      "tags": [
+        "limits",
+        "compression",
+        "tactics",
+        "long context"
+      ],
+      "aliases": [],
+      "summary": "Big windows are powerful — and silently lossy in the middle.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ctx_memory_hub",
+      "title": "Memory Systems",
+      "module": "context_memory",
+      "category": "Context & Memory Engineering",
+      "tags": [
+        "tiers",
+        "graphs",
+        "company brain",
+        "hierarchy"
+      ],
+      "aliases": [],
+      "summary": "Stateless models forget. Systems remember — if you engineer the memory.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ctxeng",
+      "title": "Context Engineering",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "context engineering",
+        "write",
+        "select",
+        "compress",
+        "isolate"
+      ],
+      "aliases": [],
+      "summary": "LangChain's framing: curate what enters and exits the finite context window — the discipline behind every reliable RAG answer.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ctxmeasure",
+      "title": "Measuring Quality",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "context quality",
+        "evals",
+        "metrics",
+        "recall"
+      ],
+      "aliases": [],
+      "summary": "The Isolation Principle",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "data_docs_hub",
+      "title": "Document Intelligence",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "parsing",
+        "kbs",
+        "vector search",
+        "pipelines"
+      ],
+      "aliases": [],
+      "summary": "Every grounded answer starts upstream of retrieval — in parsing, curation, and index ops.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "data_found_hub",
+      "title": "Data Foundations",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "pandas",
+        "regression",
+        "i/o",
+        "storytelling"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "data_ml_hub",
+      "title": "Classical + Self-Supervised ML",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "ml tools",
+        "fraud",
+        "vaes",
+        "byol",
+        "lstms"
+      ],
+      "aliases": [],
+      "summary": "Back to Data Foundations (start of Data & Platform Layers)",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "data_scale_hub",
+      "title": "Platform & Scale",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "lakehouse",
+        "profiling",
+        "finetuning",
+        "use cases"
+      ],
+      "aliases": [],
+      "summary": "Models get the credit; platforms decide whether they survive contact with production.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "datacentricai",
+      "title": "Data-Centric AI",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "data-centric ai",
+        "model-centric",
+        "label quality",
+        "annotation consistency",
+        "data governance"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "datahumanization",
+      "title": "Data Humanization & Storytelling",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "data humanization",
+        "data storytelling",
+        "scintillating grid",
+        "data artisan",
+        "aida",
+        "scqa",
+        "symptom kpi",
+        "humanized insight",
+        "roi",
+        "data-rich action-poor"
+      ],
+      "aliases": [],
+      "summary": "Raw KPI dumps overwhelm; human perception needs narrative. Four pillars bridge the gap to decisions.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "datapipeline",
+      "title": "Streaming + Lineage + Versioning",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "streaming",
+        "kafka",
+        "flink",
+        "lineage",
+        "openlineage",
+        "dvc",
+        "lakefs",
+        "partitions",
+        "schema registry"
+      ],
+      "aliases": [],
+      "summary": "Partitions from rate math, lineage from OpenLineage, versions from LakeFS/DVC — and new bytes reach retrieval only through a rag-eval Ship gate on a staging branch.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "decision_layer",
+      "title": "Decision Layer Routing",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "decision layer",
+        "route routing",
+        "abstention",
+        "selective prediction",
+        "coverage risk",
+        "typed scores",
+        "threshold policy",
+        "margin policy",
+        "decoder router",
+        "encoder head",
+        "route contract",
+        "calibration",
+        "brier score"
+      ],
+      "aliases": [],
+      "summary": "DECIDE ONCE",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "dialoguelamda",
+      "title": "Open-Domain Dialogue & LaMDA",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "dialogue",
+        "lamda",
+        "google lamda",
+        "ssi",
+        "sensibleness",
+        "specificity",
+        "interestingness",
+        "gemini",
+        "chatbots",
+        "tool grounding"
+      ],
+      "aliases": [],
+      "summary": "Open-Domain Dialogue Architecture: Google LaMDA to Gemini",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "diffusionmodels",
+      "title": "Diffusion Models & DiT",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "diffusion",
+        "diffusion models",
+        "dit",
+        "diffusion transformers",
+        "stable diffusion",
+        "flux",
+        "sora",
+        "cfg",
+        "classifier free guidance",
+        "latent diffusion",
+        "ddpm",
+        "ddim",
+        "score matching",
+        "flow matching",
+        "denoising"
+      ],
+      "aliases": [],
+      "summary": "How Diffusion Models Work: From Noise to High-Fidelity Media",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "docstruct",
+      "title": "Document Structure & Loop",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "document structure",
+        "pdf parsing",
+        "toc",
+        "loop"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "dupaudit",
+      "title": "Duplicate Content Audit",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "duplicate content",
+        "content audit",
+        "semantic similarity",
+        "probable duplicate",
+        "primary duplicate",
+        "detect only",
+        "jaccard",
+        "deduplication",
+        "corpus audit",
+        "two-phase gate",
+        "match type",
+        "overlap detection"
+      ],
+      "aliases": [],
+      "summary": "Audit integrity",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "enterpriseadvancedplaybook",
+      "title": "Enterprise AI Playbook: Advanced Topics",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "agentic patterns",
+        "react",
+        "plan and execute",
+        "multi-agent",
+        "supervisor agent",
+        "agent memory",
+        "tools",
+        "opentelemetry",
+        "prometheus",
+        "elk",
+        "grafana",
+        "celery",
+        "ray",
+        "kafka",
+        "consistent hashing",
+        "rate limiting",
+        "redis cluster",
+        "nagaraj y"
+      ],
+      "aliases": [],
+      "summary": "1 · ReAct",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "enterpriseaiops",
+      "title": "Enterprise AI Architecture & Operations",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "enterprise ai",
+        "ai architecture",
+        "ai operations",
+        "token limits",
+        "token governance",
+        "ai gateway",
+        "semantic cache",
+        "model routing",
+        "map reduce",
+        "reranker",
+        "token compression",
+        "finops",
+        "lost in the middle"
+      ],
+      "aliases": [],
+      "summary": "Enterprise AI Architecture & Operations: Beating Token Limits at Scale",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "enterprisegrade",
+      "title": "Enterprise-Grade AI: End-to-End",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "enterprise grade",
+        "end to end",
+        "mlops",
+        "drift",
+        "bias",
+        "crisp-dm",
+        "readiness",
+        "buy-in"
+      ],
+      "aliases": [],
+      "summary": "87% of AI projects never reach production. Forecasting, anomaly detection, classification on diligent data; bias traps dodged; good-enough benchmarked; four drifts watched; buy-in earned.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "evalharness",
+      "title": "Custom Eval Harness",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "eval harness",
+        "golden dataset",
+        "judge cascade",
+        "deterministic judge",
+        "llm judge",
+        "jsonl log",
+        "re-score without re-run",
+        "concurrency cap",
+        "crash safe"
+      ],
+      "aliases": [],
+      "summary": "Public benchmarks measure general capability, not your product's policy or rubric. Build a harness you own: golden dataset, inference runner, judge layer, crash-safe logger — then re-score old outputs instead of…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "filtering",
+      "title": "Retrieval = Filtering",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "retrieval",
+        "filtering",
+        "anchor detection",
+        "bm25",
+        "hybrid search",
+        "hybrid retrieval"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "finassistproject",
+      "title": "FinAssist: Banking AI Project",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "banking ai",
+        "mcp",
+        "langgraph",
+        "compliance",
+        "pii redaction",
+        "rag",
+        "agentic workflow",
+        "realtime project",
+        "portfolio",
+        "finassist"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "finops",
+      "title": "FinOps & Cost Governance",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "finops",
+        "cost governance",
+        "token bill",
+        "semantic cache",
+        "model routing",
+        "budgets",
+        "savings"
+      ],
+      "aliases": [],
+      "summary": "Five levers in order: cache removes calls, routing downgrades the rest, filtering cuts calls, compression shrinks prompts, rerank shrinks context. Model the bill before it models you.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "firstaiapp",
+      "title": "Building Your First AI App",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "first ai app",
+        "ai app",
+        "api keys",
+        "environment variables",
+        "summarizer",
+        "json response",
+        "error triaging",
+        "map reduce chunking",
+        "openai",
+        "shipping",
+        "production app"
+      ],
+      "aliases": [],
+      "summary": "Building Your First Real AI App: Architecture, APIs & Infrastructure",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fiveassets",
+      "title": "5 Assets for Agents",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "five assets",
+        "tools",
+        "evals",
+        "prompts"
+      ],
+      "aliases": [],
+      "summary": "Someone who only collects prompts is asking the model to guess. Models, licenses, and platforms will keep changing. The value comes from turning what your team already knows into work that AI can repeat, people can…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fnd_internals_hub",
+      "title": "Model Internals",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "architecture",
+        "attention",
+        "sampling",
+        "tokens",
+        "serving"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fnd_mlsoc_hub",
+      "title": "ML & Society",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "alignment",
+        "rl",
+        "dialogue",
+        "topic modeling",
+        "ethics"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fnd_multimodal_hub",
+      "title": "Multimodal Models",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "vision",
+        "diffusion",
+        "speech",
+        "multimodal"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fnd_prompts_hub",
+      "title": "Prompt Lifecycle",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt engineering",
+        "contracts",
+        "regression",
+        "management"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fnd_start_hub",
+      "title": "Start Here",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "start",
+        "orientation",
+        "glossary",
+        "first build"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "forecasttraps",
+      "title": "Forecasting Traps: Leakage Lab",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "forecasting traps",
+        "time leakage",
+        "reporting delay",
+        "walk-forward",
+        "noise floor",
+        "residual plot",
+        "availability audit",
+        "trust checklist"
+      ],
+      "aliases": [],
+      "summary": "A caveat the model ignores is not a fix",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fourpdfs",
+      "title": "One Pipeline, Four PDFs",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "four pdfs",
+        "benchmarks",
+        "evaluation"
+      ],
+      "aliases": [],
+      "summary": "Fixed vs Adapting",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fr_eval_hub",
+      "title": "Eval & Reliability",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "evals",
+        "reasoning",
+        "guardrails",
+        "fault tolerance"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fr_frontiers_hub",
+      "title": "Frontiers",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "vision",
+        "diffusion",
+        "speech",
+        "edge slms"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "fr_ops_hub",
+      "title": "Cost & Ops",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "finops",
+        "tracing",
+        "agentops",
+        "playbooks"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "frameworkcompare",
+      "title": "Agent Framework Comparison",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "compare",
+        "langchain vs langgraph",
+        "comparison",
+        "evaluation",
+        "frameworks",
+        "langchain",
+        "langgraph"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "frauddetectionml",
+      "title": "Production ML: 6 Fraud Models",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "fraud detection",
+        "production ml",
+        "nairashield",
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "latency sla",
+        "cost matrix",
+        "treeshap",
+        "explainability"
+      ],
+      "aliases": [],
+      "summary": "Production ML: 6 Fraud Models & The Metrics vs Production Gap",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "frontiers",
+      "title": "Research Frontiers",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "research frontiers",
+        "state of art",
+        "future"
+      ],
+      "aliases": [],
+      "summary": "Memento — Case-Based Reasoning Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "functionalscars",
+      "title": "Functional Scars: Corrections That Run",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "functional scars",
+        "enforcement hooks",
+        "correction layers",
+        "pre-call denial",
+        "post-call check",
+        "false positive cost",
+        "scar contract",
+        "retirement date"
+      ],
+      "aliases": [],
+      "summary": "Notes and reminders cover the first three layers of a correction. The fourth layer — a small enforcement scar on the action path — is what actually stops the next mistake. Build scars, measure them, and know their…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "functools",
+      "title": "functools Power Tricks",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "functools",
+        "total_ordering",
+        "partial",
+        "singledispatch",
+        "lru_cache",
+        "decorators",
+        "python tricks"
+      ],
+      "aliases": [],
+      "summary": "total_ordering derives 6 comparisons from 2 methods, partial freezes arguments into families, singledispatch routes by type instead of if-chains. Stdlib only, readable always — caveats attached.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "genpatterns",
+      "title": "7 Generation Patterns",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "generation patterns",
+        "contracts",
+        "pydantic"
+      ],
+      "aliases": [],
+      "summary": "The size of the model determines the number of extraction calls, not the shape of the schema. Big model = one dense call. Small model = a chain of typed extracts with Python computing in the middle and one optional…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "geopopviz",
+      "title": "Geospatial Population Viz",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "geospatial",
+        "worldpop",
+        "facebook hrsl",
+        "gadm",
+        "raster",
+        "choropleth",
+        "geopandas",
+        "plotly"
+      ],
+      "aliases": [],
+      "summary": "WorldPop 100m raster against Facebook 30m vectors, masked by GADM polygons in a notebook anyone can rerun. National agreement, district divergence — the question picks the source.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "glossary",
+      "title": "AI Glossary",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "glossary",
+        "terms",
+        "definitions",
+        "concepts"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "goaltracker",
+      "title": "2026 Goal Tracker Lab",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "goal tracker",
+        "vision board",
+        "streamlit",
+        "neon",
+        "postgres",
+        "practical lab",
+        "habits",
+        "2026",
+        "metrics"
+      ],
+      "aliases": [],
+      "summary": "Catalog goals by frequency, persist them in serverless Postgres, and read progress off an analytics dashboard.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "graphrag_system1",
+      "title": "GraphRAG: System 1 Decision Layer",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "graphrag",
+        "system 1",
+        "system 2",
+        "noul",
+        "choice primitive",
+        "score primitive",
+        "calibrated boolean",
+        "entity gate",
+        "subgraph pruning",
+        "ontology choice",
+        "gray band",
+        "dual engine",
+        "micro decisions",
+        "token budget",
+        "path ranking"
+      ],
+      "aliases": [],
+      "summary": "Why this is a System 1 job",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "graphtraversalknowledge",
+      "title": "Always-Fused Graph Traversal Knowledge Layer",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "graph traversal",
+        "always fused pipeline",
+        "bitemporal edges",
+        "entity resolution",
+        "two threshold",
+        "valid_from",
+        "valid_to",
+        "discovered contradictions"
+      ],
+      "aliases": [],
+      "summary": "Retire the heuristic router: run vector, keyword, and graph retrieval fused — on bitemporal edges with adjudicated entities.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "grokking",
+      "title": "Grokking: Delayed Generalization",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "grokking",
+        "delayed generalization",
+        "memorization vs generalization",
+        "modular addition",
+        "training dynamics",
+        "early stopping",
+        "circuit competition",
+        "interpretability",
+        "probe accuracy",
+        "flat plateau",
+        "generalization gap"
+      ],
+      "aliases": [],
+      "summary": "Why this generalizes beyond clock math",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "guardrails",
+      "title": "Responsible AI & Security Guardrails",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "responsible ai",
+        "guardrails",
+        "pii redaction",
+        "author redaction",
+        "copyright protection",
+        "ip leak defense",
+        "prompt injection",
+        "jailbreak defense",
+        "llama guard",
+        "nemo guardrails",
+        "jailbreak",
+        "injection defense",
+        "pii",
+        "content moderation"
+      ],
+      "aliases": [
+        "injection defense",
+        "jailbreak protection",
+        "safety filters"
+      ],
+      "summary": "Every prompt runs a threat gauntlet; five guardrails decide whether the output ships sanitized — or gets blocked with an alert.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "hallucbricks",
+      "title": "4 Verification Bricks",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "hallucinations",
+        "bricks",
+        "verification"
+      ],
+      "aliases": [],
+      "summary": "The Pattern Behind All Four Failures",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "hallucination",
+      "title": "Silent Hallucination Loop",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "hallucination loop",
+        "silent failure",
+        "detection"
+      ],
+      "aliases": [],
+      "summary": "LLM-as-Judge — Confirmation Bias Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "handoffwatch",
+      "title": "Handoff Watchdogs: Seam Evals",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "handoff watchdog",
+        "intermediate state eval",
+        "silent failure",
+        "empty 200",
+        "plausible but wrong",
+        "confidence floor"
+      ],
+      "aliases": [],
+      "summary": "Support-triage pipeline, three nodes deep: a 200-OK empty payload sails through tone checks and ships a polite wrong refund. Intermediate State Evals put a cheap watchdog between nodes so corruption halts where it…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "harmcauses",
+      "title": "AI Harms & Technical Causes",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "ai harms",
+        "technical causes",
+        "harm taxonomy",
+        "cause tracing",
+        "mitigation",
+        "residual risk",
+        "bias",
+        "proxy variable",
+        "objective misspecification",
+        "feedback loop",
+        "deskilling",
+        "anthropomorphism",
+        "upstream fix",
+        "downstream fix"
+      ],
+      "aliases": [],
+      "summary": "AI Harms & Their Technical Causes",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "hierrag",
+      "title": "Hierarchical Retrieval",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "hierarchical",
+        "table of contents",
+        "toc",
+        "tree"
+      ],
+      "aliases": [],
+      "summary": "NIST SP 800-53 TOC Tree",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "humancentric",
+      "title": "Human-Centric AI Manifesto",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "human-centric",
+        "manifesto",
+        "do no harm",
+        "value-sensitive design",
+        "filter bubble",
+        "facct",
+        "compliance"
+      ],
+      "aliases": [],
+      "summary": "Compartmentalized metrics, smoker-satisfied filter bubbles, non-voluntary exposure, FAccT and compliance falling short — answered by value-sensitive design and concentric rollout (support→automation, internal→customer).",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "interviewmindset",
+      "title": "Interview Mindset",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "interview mindset",
+        "coding interview",
+        "system design round",
+        "behavioral interview",
+        "star method",
+        "ai-assisted coding",
+        "trade-offs",
+        "hints",
+        "verification",
+        "big tech loop",
+        "bluffing",
+        "hiring"
+      ],
+      "aliases": [],
+      "summary": "You just passed the verification axis",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "interviewprep",
+      "title": "RAG Interview Prep",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "interview",
+        "questions",
+        "rag interview",
+        "q&a",
+        "study plan"
+      ],
+      "aliases": [],
+      "summary": "A complete, practical Q&A masterclass featuring 32+ high-frequency interview questions, category filters, code snippets, key takeaways, and a 7-day study plan.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "keras3",
+      "title": "Keras 3.0 Multi-Backend Lab",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "keras 3.0",
+        "pytorch backend",
+        "jax backend",
+        "tensorflow",
+        "nmt",
+        "encoder decoder",
+        "multi-backend",
+        "tensor",
+        "tensors"
+      ],
+      "aliases": [],
+      "summary": "One unified API over three execution backends with seamless switching, running a sequence-to-sequence encoder-decoder translator.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "knowledgebase",
+      "title": "Efficient Knowledge Base",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "knowledge base",
+        "efficient knowledge base",
+        "top 10 questions",
+        "cleansing",
+        "deduplication",
+        "hnsw",
+        "ivf",
+        "flat",
+        "rbac",
+        "freshness ttl",
+        "17"
+      ],
+      "aliases": [],
+      "summary": "Ingest broadly, clean ruthlessly, chunk atomically, index by shape, and never stop evaluating freshness.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "langchain",
+      "title": "LangChain Ecosystem",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "langchain",
+        "framework",
+        "chains",
+        "lcel",
+        "pipeline",
+        "prompts",
+        "models",
+        "parsers",
+        "lang chain"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "langgraph",
+      "title": "LangGraph Stateful Graphs",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "langgraph",
+        "state graph",
+        "nodes",
+        "edges",
+        "hitl",
+        "human in the loop",
+        "checkpointing",
+        "cyclic",
+        "multi-agent",
+        "lang graph"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "linearregression",
+      "title": "Linear Regression & Gradient Descent",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "linear regression",
+        "cost function",
+        "gradient descent",
+        "mse",
+        "mae",
+        "house pricing",
+        "weight update",
+        "optimization"
+      ],
+      "aliases": [],
+      "summary": "Fit house price to size, measure what the line misses, then walk the loss surface downhill.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "llmevals",
+      "title": "LLM Evals Quality Gate",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "llm evals",
+        "evals based on vibes",
+        "missing layer",
+        "attribution",
+        "specificity",
+        "quality gate",
+        "serve retry block",
+        "regression",
+        "product manager",
+        "pm eval",
+        "spam filter",
+        "tax chatbot",
+        "recsys",
+        "eval to launch",
+        "gsm-symbolic",
+        "gsm-noop",
+        "apple benchmark",
+        "true reasoning",
+        "benchmark contamination"
+      ],
+      "aliases": [],
+      "summary": "LLM Evals Are Based on Vibes: The Missing Quality Gate",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "llmfinetuning",
+      "title": "LLM Fine-Tuning & QLoRA Guide",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "model fine tuning",
+        "fine-tuning",
+        "fine tuning",
+        "llm fine tuning",
+        "qlora",
+        "lora",
+        "peft",
+        "4-bit nf4",
+        "double quantization",
+        "paged optimizers",
+        "instruction backtranslation",
+        "sfttrainer",
+        "single gpu",
+        "dpo",
+        "rlhf",
+        "unsloth",
+        "axolotl",
+        "merge_and_unload"
+      ],
+      "aliases": [],
+      "summary": "Decide between encoding and retrieving, freeze the base in 4-bit, train small adapters, merge for inference.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "llmreliability",
+      "title": "LLM Reliability & Fault Tolerance",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "llm reliability",
+        "fault tolerance",
+        "xml tags",
+        "markup tags",
+        "pydantic validation",
+        "exponential backoff",
+        "multi-provider fallback",
+        "fallback chain",
+        "stochastic"
+      ],
+      "aliases": [],
+      "summary": "Stochastic outputs go in; five deterministic mechanisms stand between them and production.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "llmsampling",
+      "title": "LLM Generation & Sampling",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "logits",
+        "sampling",
+        "temperature",
+        "top-p",
+        "top-k",
+        "min-p",
+        "nucleus sampling",
+        "greedy decoding",
+        "repetition penalty",
+        "softmax",
+        "beam search",
+        "autoregressive",
+        "generation mechanics",
+        "llm generation"
+      ],
+      "aliases": [],
+      "summary": "How LLMs Generate Text: Logits, Softmax & Sampling",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "longcontext",
+      "title": "Long-Context Tactics",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "long context",
+        "lost in the middle",
+        "needle haystack",
+        "context compression",
+        "compaction",
+        "retrieve then read",
+        "anchors"
+      ],
+      "aliases": [],
+      "summary": "Recall is U-shaped: heads and tails stick, middles vanish. Anchor twice, compress on a ladder, and retrieve-then-read the moment you overflow.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "loopengineering",
+      "title": "Loop Engineering",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "loop engineering",
+        "ralph loop",
+        "ralf",
+        "ralphex",
+        "boris cherny",
+        "peter steinberger",
+        "goal loop",
+        "loop library",
+        "69 loops",
+        "claude basics",
+        "cross-model review",
+        "autonomous agent loops"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "lstm",
+      "title": "LSTMs: Foundations & Transformers' Rise",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "lstm",
+        "gru",
+        "rnn",
+        "vanishing gradient",
+        "exploding gradient",
+        "gates",
+        "forget gate",
+        "cell state",
+        "sequence model",
+        "recurrent network",
+        "transformers won"
+      ],
+      "aliases": [],
+      "summary": "The sequence-model background that explains why transformers exist — gates, a worked numeric example, honest trade-offs, and where LSTMs still ship today.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "mcpclient",
+      "title": "MCP: Model Context Protocol",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "mcp",
+        "model context protocol",
+        "mcp server",
+        "mcp client",
+        "tools",
+        "resources",
+        "prompts",
+        "streamlit",
+        "remote mcp server",
+        "deepwiki",
+        "huggingface",
+        "json-rpc 2.0",
+        "stdio",
+        "streamable http",
+        "tool calling"
+      ],
+      "aliases": [],
+      "summary": "A web frontend drives a protocol engine that negotiates transports, calls tools, and normalizes responses from remote servers.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "medallionarch",
+      "title": "Medallion Architecture",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "medallion",
+        "bronze",
+        "silver",
+        "gold",
+        "data lakehouse"
+      ],
+      "aliases": [],
+      "summary": "Medallion Data Quality Flow Diagram Across Schemas",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "memeng",
+      "title": "Memory Engineering",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "memory engineering",
+        "persistent memory",
+        "long-term"
+      ],
+      "aliases": [],
+      "summary": "Speed Diagram",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "memhierarchy",
+      "title": "Memory Hierarchy & Lifecycle",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "memory hierarchy",
+        "working episodic semantic",
+        "memgpt",
+        "forgetting",
+        "salience",
+        "pii quarantine",
+        "personalization",
+        "cold archive"
+      ],
+      "aliases": [],
+      "summary": "Working context is scarce; episodic, semantic and cold tiers are cheap. Score every event, page like MemGPT, quarantine PII before scoring, and forget by rule — not by accident.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "mlproblems",
+      "title": "Practical ML Problem Framing",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "machine learning problem",
+        "problem framing",
+        "classification",
+        "regression",
+        "clustering",
+        "rule extraction",
+        "given identify benefit",
+        "problem taxonomy",
+        "is this ml",
+        "spam detection",
+        "fraud detection",
+        "decision tree",
+        "problem type",
+        "ai effect",
+        "ai-complete"
+      ],
+      "aliases": [],
+      "summary": "Work backwards from the outcome",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "modeldeploy",
+      "title": "Model Deployment",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "model deployment",
+        "docker",
+        "fastapi",
+        "ec2",
+        "containerization",
+        "ml deployment"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "modellandscape",
+      "title": "Model Landscape & Selection",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "model landscape",
+        "model selection",
+        "decision engine",
+        "open weights",
+        "closed api",
+        "deepseek-v3",
+        "deepseek-r1",
+        "llama 3.3",
+        "claude 3.5",
+        "gpt-4o",
+        "slms",
+        "small language models",
+        "phi-4",
+        "smollm",
+        "test-time compute",
+        "reasoning models",
+        "litellm"
+      ],
+      "aliases": [],
+      "summary": "Foundation Model Landscape: Open, Closed, SLMs & Reasoning",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "modelrouting",
+      "title": "Adaptive Model Routing",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "model routing",
+        "adaptive router",
+        "tiers",
+        "jit planning",
+        "inference cost",
+        "fast balanced powerful"
+      ],
+      "aliases": [],
+      "summary": "Static flagship-everywhere wastes 90%+ on easy work. JIT per-agent planning plus a cheap classifier scoring complexity × reasoning × accumulated context routes every sub-task to fast, balanced, or powerful.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "modelvalidation",
+      "title": "GenAI Validation Playbook (Banking)",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "model validation",
+        "sr 11-7",
+        "banking",
+        "risk tiering",
+        "conceptual soundness",
+        "outcomes analysis",
+        "monitoring",
+        "judge the judge",
+        "robustness"
+      ],
+      "aliases": [],
+      "summary": "No dev sample, vendor core, silent drift: SR 11-7's three pillars survive, but evidence changes completely. Tier by travel × acts × materiality, then dimension-battery, robustness, and judge-the-judge.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "modernioformats",
+      "title": "Fast Data I/O: Parquet, Arrow & DuckDB",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "parquet",
+        "arrow",
+        "feather",
+        "duckdb",
+        "polars",
+        "pd.read_csv",
+        "csv",
+        "data io",
+        "columnar",
+        "predicate pushdown",
+        "zero-copy"
+      ],
+      "aliases": [],
+      "summary": "Fast Data I/O: Goodbye CSV, Hello Parquet, Arrow & DuckDB",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "multiagent",
+      "title": "Multi-Agent Pipelines",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "handoffs"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "multiagentcoord",
+      "title": "Multi-Agent Coordination",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "multi-agent coordination",
+        "specialist agents",
+        "coordinator",
+        "typed findings",
+        "contradiction detection",
+        "risk routing",
+        "model selection"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "multilingualclassification",
+      "title": "Multilingual Text Classification",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "multilingual",
+        "bge-m3",
+        "scikit-llm",
+        "ollama",
+        "text classification",
+        "embeddings",
+        "logistic regression",
+        "machine learning mastery"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "multilingualrag",
+      "title": "Multilingual RAG Routing",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "multilingual rag",
+        "cross-lingual",
+        "translate query",
+        "me5",
+        "bge-m3",
+        "fertility",
+        "entity drift"
+      ],
+      "aliases": [],
+      "summary": "EN-dominant + low volume → translate the query. Latency-sensitive → native multilingual embed. High volume → translate the corpus once. Entities never travel without source spans.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "multimodalrag",
+      "title": "Multimodal RAG & Vision",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "multimodal rag",
+        "vision rag",
+        "clip",
+        "siglip",
+        "deplot",
+        "chart qa",
+        "vqa",
+        "layout",
+        "ocr"
+      ],
+      "aliases": [],
+      "summary": "Scans get OCR+layout, tables get grids, charts get DePlot, photos get SigLIP+VQA. Every modality cites geometry — bbox, rect, figure. Captions without verification are hallucinations with coordinates.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "nsquaredpizza",
+      "title": "The N² Pizza Problem",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "quadratic memory",
+        "n squared",
+        "ml memory",
+        "pizza problem",
+        "cluster matching",
+        "bounding",
+        "decimation",
+        "kd-tree"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "observability",
+      "title": "AI Observability & Tracing",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "observability",
+        "tracing",
+        "opentelemetry",
+        "langsmith",
+        "langfuse",
+        "spans",
+        "sampling",
+        "monitoring"
+      ],
+      "aliases": [],
+      "summary": "Traces carry prompts, spans carry scores, versions pin every span. 100% of errors, 5% of success, all of canary — thin sampling is incident blindness.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "overview",
+      "title": "Home / Overview",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "overview",
+        "home",
+        "introduction",
+        "dashboard"
+      ],
+      "aliases": [],
+      "summary": "Build, learn, and master the art of Generative AI.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pandasdataframes",
+      "title": "Pandas DataFrames Fundamentals",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "pandas dataframes",
+        "numpy arrays",
+        "ndarrays",
+        "dataframe initialization",
+        "read_csv",
+        "dictionaries",
+        "in-memory analytics"
+      ],
+      "aliases": [],
+      "summary": "Heterogeneous lists, vectorized homogeneous arrays, and labeled in-memory tables — plus the three ways frames get built.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pandasmem",
+      "title": "Pandas Memory Optimization",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "pandas memory",
+        "usecols",
+        "dtype",
+        "category",
+        "sparse",
+        "chunksize",
+        "inplace"
+      ],
+      "aliases": [],
+      "summary": "Inplace over copies, usecols over everything, downcast/category/sparse dtypes, dtypes-at-read, chunksize streaming — with every caveat attached.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pipeline",
+      "title": "7-Stage Pipeline Sim",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "pipeline",
+        "vector db",
+        "embedding",
+        "chunking"
+      ],
+      "aliases": [],
+      "summary": "Each stage filters noise: hybrid fuses dense + sparse retrieval, rerank keeps the top-5, and compression trims tokens before the LLM generates.",
+      "related": [],
+      "kind": "simulator"
+    },
+    {
+      "id": "posencoding",
+      "title": "Positional Encoding for Time Series",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "positional encoding",
+        "sinusoidal",
+        "time series",
+        "self-attention order",
+        "qkv",
+        "rope",
+        "lags"
+      ],
+      "aliases": [],
+      "summary": "Five weekday temps through scalar→embed→QKV: shuffle them and attention can't tell. Sinusoidal clocks restore order and relative distance (t−1, t−7, t−30).",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "powerfeatures",
+      "title": "Power Features",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "power features",
+        "advanced",
+        "optimizations"
+      ],
+      "aliases": [],
+      "summary": "OpenWiki Daily Documentation Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "practices",
+      "title": "Best Practices",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "best practices",
+        "guidelines",
+        "checklist"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "prodrag",
+      "title": "Production RAG Pipeline",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "production rag",
+        "pdf",
+        "extraction",
+        "tables"
+      ],
+      "aliases": [],
+      "summary": "Multi-word Keyword Detection",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "productionragops",
+      "title": "Production RAG & AgentOps",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "agentops",
+        "mlops",
+        "earned complexity",
+        "rag complexity",
+        "faq as rag",
+        "semantic cache",
+        "noisy text",
+        "ocr",
+        "typos",
+        "levenshtein",
+        "symspell",
+        "pass^k",
+        "tau-bench",
+        "compounding errors",
+        "hard loop cap",
+        "opentelemetry"
+      ],
+      "aliases": [],
+      "summary": "{activeAbsenceCase.structuredResponse.justification}",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "progress",
+      "title": "Progress Tracker",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "progress",
+        "tracking",
+        "checklist"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "projectprepframework",
+      "title": "Solve the Right Problem: 6-Doc Prep",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "solve the right problem",
+        "project preparation framework",
+        "agentic ai",
+        "pid",
+        "discovery report",
+        "functional requirements",
+        "technical requirements",
+        "governance raci",
+        "roadmap",
+        "reversibility"
+      ],
+      "aliases": [],
+      "summary": "Agentic AI makes implementation cheap — so problem definition becomes the bottleneck. 6 short docs that make decisions explicit, durable and usable by humans + agents.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptalignment",
+      "title": "Alignment & Approval Frameworks",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt framework",
+        "approval request",
+        "task completion report",
+        "token utilization report",
+        "alignment protocol",
+        "pre-flight check",
+        "meta-prompt",
+        "two-phase prompt",
+        "clarifying questions",
+        "budget report",
+        "action required"
+      ],
+      "aliases": [],
+      "summary": "Failed tasks are visible spend",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptcontracts",
+      "title": "Prompt Contracts & Version Gates",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt contracts",
+        "contract validation",
+        "version pin",
+        "breaking change",
+        "section manifest",
+        "capability flags",
+        "prompt management"
+      ],
+      "aliases": [],
+      "summary": "The dependency graph says what to retest; contracts say whether the change may ship at all. Four parts, five breaking rules, one CI gate. Upstream of graphs and golden sets.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptdependencygraph",
+      "title": "Prompt Dependency Graph",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt dependency graph",
+        "blast radius",
+        "reachable vs candidate",
+        "change impact analysis",
+        "section dependents",
+        "composable prompts",
+        "retesting"
+      ],
+      "aliases": [],
+      "summary": "Composable prompts create a blast radius with no compiler to catch it. Pure-Python dependency graph separates Reachable (structural ceiling) from Candidate (section-aware eval set).",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptfundamentals",
+      "title": "Prompt Engineering & Cognitive Patterns",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt engineering",
+        "zero-shot",
+        "few-shot",
+        "in-context learning",
+        "chain-of-thought",
+        "cot",
+        "tree-of-thoughts",
+        "tot",
+        "directional stimulus",
+        "delimiters",
+        "system prompt",
+        "dspy",
+        "declarative prompts"
+      ],
+      "aliases": [],
+      "summary": "Prompt Engineering: Cognitive Patterns & System Architecture",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptlearning",
+      "title": "Prompt Learning & English Feedback",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt learning",
+        "english feedback",
+        "voyager",
+        "karpathy",
+        "meta-prompt",
+        "instruction management",
+        "online optimization",
+        "critique",
+        "evals"
+      ],
+      "aliases": [],
+      "summary": "Skip weight gradients: critique outputs in plain language, fold the critique into system instructions, repeat until rules stick.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptmgmt",
+      "title": "Prompt Management",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompts",
+        "prompt management",
+        "versioning",
+        "prompt engineering",
+        "templates"
+      ],
+      "aliases": [],
+      "summary": "Dependency Blast Radius Graph",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "promptregression",
+      "title": "Prompt Regression Detection",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt regression",
+        "golden set",
+        "behavioural diff",
+        "canary",
+        "rollback",
+        "quiet failure",
+        "evals"
+      ],
+      "aliases": [],
+      "summary": "Structurally valid prompts still regress behaviourally. Golden sets, old-vs-new diffs, canaries and citation gates catch it; rollback rungs contain it. Every rollback donates its case back to the suite.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "proxypointer",
+      "title": "Proxy-Pointer RAG",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "proxy pointer",
+        "proxy pointer rag",
+        "structure meets scale",
+        "skeleton tree",
+        "breadcrumb injection",
+        "faiss pointer map",
+        "gemini flash lite noise filter",
+        "15"
+      ],
+      "aliases": [],
+      "summary": "Nine deterministic stages from raw markdown to an indexed pointer map — one LLM call, everything else rules and regex.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pydescriptors",
+      "title": "Python Descriptors",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "python descriptors",
+        "controlled attributes",
+        "validated attribute",
+        "computed attribute",
+        "lazy loading",
+        "__get__",
+        "__set__",
+        "__set_name__",
+        "attribute protocol",
+        "data descriptor"
+      ],
+      "aliases": [],
+      "summary": "Writes are rejected on purpose",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pythonengineering",
+      "title": "5 Python Engineering Simulators",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "computational engineering",
+        "fea",
+        "finite element",
+        "pid controller",
+        "harmonic oscillator",
+        "rankine cycle",
+        "scipy",
+        "solve_ivp"
+      ],
+      "aliases": [],
+      "summary": "5 Computational Engineering Simulators in Python",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "pythonprofiling",
+      "title": "Python Performance Profiling",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "python profiling",
+        "cprofile",
+        "snakeviz",
+        "line_profiler",
+        "scalene",
+        "performance",
+        "vectorization",
+        "tottime",
+        "cumtime"
+      ],
+      "aliases": [],
+      "summary": "Think Your Python Code Is Slow? Stop Guessing, Start Measuring",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "qparseloop",
+      "title": "Question Parsing Loop",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "question parsing",
+        "query rewrite",
+        "intent"
+      ],
+      "aliases": [],
+      "summary": "The Small Loop — 6 Steps",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "quantserve",
+      "title": "Quantization & Model Serving",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "quantization",
+        "awq",
+        "gptq",
+        "gguf",
+        "vllm",
+        "tensorrt",
+        "vram",
+        "serving",
+        "pagedattention"
+      ],
+      "aliases": [],
+      "summary": "70B drops 140GB → 35GB at −1–3% quality. VRAM math (weights + KV cache) picks the quant; workload picks vLLM, TensorRT, TGI, or llama.cpp.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rag",
+      "title": "9 RAG Architectures",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "rag",
+        "naive",
+        "advanced",
+        "hybrid",
+        "self-rag",
+        "crag",
+        "graphrag",
+        "retrieval",
+        "retrieval augmented generation",
+        "hybrid search",
+        "hybrid retrieval",
+        "bm25"
+      ],
+      "aliases": [
+        "rag overview",
+        "rag types",
+        "types of rag",
+        "rag architectures",
+        "naive rag",
+        "hybrid rag",
+        "retrieval",
+        "bm25 rag"
+      ],
+      "summary": "Start with Naive RAG, ship Hybrid as the production baseline, and layer Graph / Agentic / Multimodal for hard enterprise knowledge.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rag_advanced_hub",
+      "title": "Advanced RAG",
+      "module": "rag_architecture",
+      "category": "RAG Architectures & Pipelines",
+      "tags": [
+        "production",
+        "agents",
+        "graphs",
+        "sql",
+        "verification"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rag_core_hub",
+      "title": "RAG Core",
+      "module": "rag_architecture",
+      "category": "RAG Architectures & Pipelines",
+      "tags": [
+        "pipeline",
+        "chunking",
+        "parsing",
+        "retrieval"
+      ],
+      "aliases": [],
+      "summary": "The foundation of grounded AI: architectures, pipelines, chunking, and queries.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rag_practice_hub",
+      "title": "RAG in Practice",
+      "module": "rag_architecture",
+      "category": "RAG Architectures & Pipelines",
+      "tags": [
+        "case studies",
+        "interview prep",
+        "capstone"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rag_precision_hub",
+      "title": "Retrieval Precision",
+      "module": "rag_architecture",
+      "category": "RAG Architectures & Pipelines",
+      "tags": [
+        "rerank",
+        "eval",
+        "tables",
+        "multilingual"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ragbeyond",
+      "title": "Beyond RAG",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "beyond rag",
+        "future architectures",
+        "agents"
+      ],
+      "aliases": [],
+      "summary": "The Telephone Game",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ragcasestudies",
+      "title": "Enterprise Case Studies & Blueprints",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "case study",
+        "sdlc rag",
+        "financial rag",
+        "devcontext",
+        "system design",
+        "pseudocode",
+        "architecture",
+        "blueprints"
+      ],
+      "aliases": [],
+      "summary": "From SLA and requirements to ingestion, orchestration, evals, safeguards, and explicit trade-offs.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ragchunking",
+      "title": "RAG Chunking Strategy",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "chunking",
+        "text splitting",
+        "late chunking",
+        "recursive character splitter",
+        "semantic chunking",
+        "sentence boundaries",
+        "overlap",
+        "parent child",
+        "contextual retrieval",
+        "fixed size"
+      ],
+      "aliases": [],
+      "summary": "Chunking is the single highest-leverage decision in RAG. Explore 8 distinct splitting paradigms—from naive fixed-size windows to AST Markdown structures, Anthropic's Contextual Retrieval, and Jina's bidirectional Late…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "ragcorpusshapes",
+      "title": "Three Kinds of RAG Corpus & Selection",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "rag corpus shapes",
+        "flat pile failure modes",
+        "unrelated pdfs",
+        "homogeneous typed corpus",
+        "case file bundles",
+        "metadata table indexing",
+        "baseline waste"
+      ],
+      "aliases": [],
+      "summary": "A flat pile of vectors fails in predictable ways; three diagnostic questions reveal the corpus shape, and the shape picks the architecture.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rageval",
+      "title": "RAG Eval Triad & Ship Gates",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "rag eval",
+        "ragas",
+        "faithfulness",
+        "context precision",
+        "context recall",
+        "answer relevance",
+        "ship gate",
+        "evals"
+      ],
+      "aliases": [],
+      "summary": "Four numbers separate retrieval faults from generation faults. Faithfulness below 0.85 means the generator is ungrounded; recall below 0.7 means the retriever is blind. Prompt tuning fixes neither.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "raginterview",
+      "title": "30 Senior RAG Answers",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "rag interview",
+        "senior answers",
+        "pro insight",
+        "lost in the middle",
+        "hybrid search",
+        "rrf",
+        "reranker",
+        "ragas metrics",
+        "hallucination gate",
+        "production rag"
+      ],
+      "aliases": [],
+      "summary": "Retrieval quality is the ceiling",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "reasoningbench",
+      "title": "LLM Reasoning & GSM-Symbolic",
+      "module": "frontiers_production",
+      "category": "Production & Frontiers",
+      "tags": [
+        "gsm-symbolic",
+        "gsm-noop",
+        "apple benchmark",
+        "true reasoning",
+        "benchmark contamination",
+        "llm reasoning",
+        "symbolic mutation",
+        "noise collapse"
+      ],
+      "aliases": [],
+      "summary": "Are models like GPT-4o, Claude 3.5, and Llama 3 genuine abstract reasoners or sophisticated statistical pattern matchers? Based on Apple's landmark GSM-Symbolic research study.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "redesign",
+      "title": "Redesign Work First",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "redesign work",
+        "process",
+        "automation"
+      ],
+      "aliases": [],
+      "summary": "Are we buying more AI, or are we redesigning the work that can produce the better business result?",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "refactorhealth",
+      "title": "Refactoring Health Score",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "refactoring health",
+        "code health score",
+        "duplication",
+        "dead code",
+        "complexity hotspots",
+        "per-commit measurement",
+        "anti-gaming",
+        "stop conditions"
+      ],
+      "aliases": [],
+      "summary": "Health is a weighted sum of three sub-scores. The lowest one tells you where to work. Measure, fix one thing, run tests, commit, and measure again — with proof that every deletion was allowed.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "reinforcementlearning",
+      "title": "Reinforcement Learning: 3 Baselines & MDPs",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "reinforcement learning",
+        "rl",
+        "baselines",
+        "markov decision process",
+        "mdp",
+        "ppo",
+        "dqn",
+        "dynamic pricing",
+        "consumer rl",
+        "next-best-action",
+        "ltv",
+        "gymnasium"
+      ],
+      "aliases": [],
+      "summary": "Reinforcement Learning: 3 Baseline Policies & Consumer Business Engines",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rerankers",
+      "title": "Rerankers & Late Interaction",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "reranker",
+        "cross-encoder",
+        "cohere rerank",
+        "rankgpt",
+        "colbert",
+        "late interaction",
+        "hyde",
+        "query expansion",
+        "bge-reranker"
+      ],
+      "aliases": [],
+      "summary": "Bi-encoders recall; they don't discriminate. A cross-encoder over the top-50 rescues buried truths (0.58 → 0.95) and buries confident distractors. ColBERT for term-heavy, HyDE for vague.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "reversalcurse",
+      "title": "The Reversal Curse",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "reversal curse",
+        "one-way memory",
+        "directional recall",
+        "embedding updates",
+        "ask both directions",
+        "symmetric facts",
+        "retrieval fix"
+      ],
+      "aliases": [],
+      "summary": "Large-model studies found a stubborn asymmetry: train on facts phrased as “A is B” and the model answers “what is A?” fluently — then fails “what is B?”. The link was written in one direction only, and recall cannot…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "routercheap",
+      "title": "Zero-Model Fast Router",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "zero-model router",
+        "fast-path",
+        "calling the llm less",
+        "latency",
+        "cost",
+        "line_df",
+        "co_occurrence_score",
+        "margin",
+        "09ter",
+        "frugalgpt",
+        "router",
+        "fast router"
+      ],
+      "aliases": [],
+      "summary": "A 0.1ms deterministic score plus a margin gate routes clean answers around the model; only genuine reasoning pays the full pipeline.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "rowlevelrag",
+      "title": "Row-Level Table Chunks for RAG",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "row level chunks",
+        "table rag",
+        "tabular retrieval",
+        "serialize_table_rows",
+        "pipe parser",
+        "docling",
+        "dual scale index"
+      ],
+      "aliases": [],
+      "summary": "Whole tables drown the model in irrelevant rows; row-level chunks plus a dual index retrieve exactly what's asked.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "selfattention",
+      "title": "Transformers & Self-Attention",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "self-attention",
+        "transformer",
+        "query key value",
+        "qkv",
+        "scaled dot product",
+        "mha",
+        "gqa",
+        "mqa",
+        "mla",
+        "multi-head attention",
+        "grouped query attention",
+        "rope",
+        "rotary embeddings",
+        "attention weights",
+        "attention heatmap",
+        "tensor",
+        "tensors",
+        "tensor math"
+      ],
+      "aliases": [],
+      "summary": "Understand the fundamental mechanism powering modern LLMs. Learn how Query, Key, and Value projections compute token-to-token contextual relevance, how causal masking prevents lookahead leakage, and how MHA evolved into…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "slashcommands",
+      "title": "Slash Commands for Better Answers",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "slash commands",
+        "response shape",
+        "prompt shorthand",
+        "tldr",
+        "table mode",
+        "critic mode",
+        "rubber duck",
+        "devils advocate",
+        "custom commands",
+        "prompt contracts",
+        "bullets mode",
+        "clarifying questions"
+      ],
+      "aliases": [],
+      "summary": "Slash Commands: One Token of Intent Beats a Stack of Instructions",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "slmedge",
+      "title": "Edge SLMs & Distillation",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "slm",
+        "small language models",
+        "distillation",
+        "phi",
+        "smollm",
+        "qwen",
+        "edge inference",
+        "gguf",
+        "speculative decoding"
+      ],
+      "aliases": [],
+      "summary": "Distill to 10% size at ~90% quality, quantize to GGUF, pass the server golden set, then ship. Local SLM routes and classifies; cloud verifies. Silent downgrades are incidents.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "speculativedecoding",
+      "title": "Speculative Decoding",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "speculative decoding",
+        "draft model",
+        "target model",
+        "inference speed",
+        "memory bandwidth",
+        "medusa",
+        "eagle",
+        "prompt lookup decoding",
+        "vllm",
+        "lossless acceleration"
+      ],
+      "aliases": [],
+      "summary": "Autoregressive decoding is memory-bandwidth bound: each token reloads the full weight set. A fast draft proposes a short chain; the target model accepts or rejects in parallel — often 2–3× faster without changing…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "speechvoice",
+      "title": "Speech AI & Voice Agents",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "speech",
+        "voice",
+        "whisper",
+        "asr",
+        "tts",
+        "speech-to-speech",
+        "voice agent",
+        "mel-spectrogram",
+        "encodec",
+        "rvq",
+        "audio codec",
+        "silero vad",
+        "audio tokenization"
+      ],
+      "aliases": [],
+      "summary": "Speech AI, Whisper & Real-Time Voice Agents",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "structuredoutputs",
+      "title": "Structured Outputs",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "structured outputs",
+        "json schema",
+        "constrained decoding",
+        "fsm",
+        "outlines",
+        "pydantic",
+        "instructor",
+        "grammars",
+        "logit masking"
+      ],
+      "aliases": [],
+      "summary": "From retry loops to server-side enforcement to mathematically guaranteed constrained decoding.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "subjectleak",
+      "title": "Subject Leakage in Evaluation",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "data leakage",
+        "subject leakage",
+        "identity leakage",
+        "train test split",
+        "segment split",
+        "subject blocked",
+        "eeg",
+        "cross validation",
+        "evaluation integrity",
+        "inflation",
+        "generalization",
+        "holdout",
+        "loso"
+      ],
+      "aliases": [],
+      "summary": "Subject Leakage: When Models See the Same People Twice",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "synasyncagent",
+      "title": "Sync vs Async Agent Execution",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "synchronous execution",
+        "asynchronous execution",
+        "fire and forget",
+        "job queue",
+        "state checkpointing",
+        "timeout trap",
+        "pattern picker",
+        "background workers"
+      ],
+      "aliases": [],
+      "summary": "Short jobs can hold the line and answer directly. Long jobs must return a job id, work in the background, and report back. Pick wrong and the connection drops while the tokens keep burning.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "system1head",
+      "title": "Single-Pass Decision Head",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "decision head",
+        "classification head",
+        "head swap",
+        "frozen backbone",
+        "single forward pass",
+        "system 1",
+        "dynamic quantization",
+        "int8",
+        "ci hook",
+        "name body match",
+        "exit code",
+        "selective classifier"
+      ],
+      "aliases": [],
+      "summary": "Single-Pass Decision Head: One Forward Pass Instead of a Decoding Loop",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "tablegridrag",
+      "title": "Tables in PDFs: Don't Flatten the Grid",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "tables in pdfs",
+        "table_df_meta",
+        "table grid",
+        "o1 o2 o3 o4 o5",
+        "header propagation",
+        "multi-page concat",
+        "question projection",
+        "columnar extraction",
+        "vision fallback",
+        "dispatcher"
+      ],
+      "aliases": [],
+      "summary": "The number lives at row × column. Flatten to text and the intersection is gone. Diagnostic table_df_meta + 5 composable ops (O1–O5) + dispatcher keep tables as data.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "temporalgraphrag",
+      "title": "Temporal Graph RAG: Facts With Dates",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "temporal graphrag",
+        "knowledge quads",
+        "recency weight",
+        "half life decay",
+        "date filter",
+        "fact timeline",
+        "time aware retrieval",
+        "valid interval",
+        "future leakage"
+      ],
+      "aliases": [],
+      "summary": "Temporal Graph RAG: Facts Have a Date of Record",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "textclassificationdata",
+      "title": "How Much Labeled Data Do You Need?",
+      "module": "rag_architecture",
+      "category": "RAG Architectures & Pipelines",
+      "tags": [
+        "text classification",
+        "labeled data",
+        "tf-idf",
+        "learning curves",
+        "data efficiency",
+        "zero-shot",
+        "llm vs classical"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "textclusteringhdbscan",
+      "title": "Text Clustering with HDBSCAN",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "clustering",
+        "hdbscan",
+        "umap",
+        "sentence-transformers",
+        "topic discovery",
+        "density-based",
+        "unsupervised",
+        "machine learning mastery"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "texttosql",
+      "title": "Text-to-SQL Agent Loop",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "text to sql",
+        "sql agent",
+        "schema linking",
+        "guarded sql",
+        "aggregate",
+        "validity join",
+        "read-only"
+      ],
+      "aliases": [],
+      "summary": "Link schema, generate SELECT-only SQL behind four guards, execute with one repair, interpret with SQL+hash citation. Joins carry validity predicates; grain warnings are mandatory.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "threelayers",
+      "title": "3 Engineering Layers",
+      "module": "data_platform",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "3 layers",
+        "prompt",
+        "context",
+        "loop",
+        "anthropic"
+      ],
+      "aliases": [],
+      "summary": "Prompt, context, and loop — each layer owns a failure mode and a fix.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "threesentenceprompt",
+      "title": "Prompt Framework & Methodology",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "prompt engineering",
+        "3 sentences",
+        "plan-first",
+        "better prompts",
+        "ai productivity",
+        "brain dump",
+        "messy prompts",
+        "course correction",
+        "framework",
+        "methodology",
+        "prompt patterns",
+        "prompt framework",
+        "prompt methodology",
+        "quality controller",
+        "prompt optimizer",
+        "prompt studio",
+        "prompt composition",
+        "framework catalog",
+        "few-shot",
+        "grounding",
+        "prompt builder",
+        "prompt evaluation",
+        "structure a prompt",
+        "blueprint",
+        "rtco",
+        "prompt template",
+        "image prompt",
+        "consistent ai images",
+        "text to image prompt"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "timeseriesanomaly",
+      "title": "Time Series Anomaly Autoencoder",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "time series anomaly",
+        "autoencoders",
+        "reconstruction error",
+        "mse loss",
+        "1d cnn",
+        "percentile threshold",
+        "unsupervised anomaly detection"
+      ],
+      "aliases": [],
+      "summary": "Train on normal signals only. What reconstructs cleanly is normal; what the bottleneck cannot rebuild is anomalous.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "tokenbill",
+      "title": "3× Token Bill Fix",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "token bill",
+        "cost optimization",
+        "pricing"
+      ],
+      "aliases": [],
+      "summary": "Retry Cascade vs Isolated Retry Infographic",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "tokenization",
+      "title": "Tokenization & Fertility",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "tokenization",
+        "bpe",
+        "unigram",
+        "wordpiece",
+        "fertility",
+        "multilingual tokens",
+        "tiktoken"
+      ],
+      "aliases": [],
+      "summary": "BPE merges up, Unigram prunes down, WordPiece likelihood-merges. Fertility decides the multilingual tax: Hindi/Arabic cost ~2x English for identical meaning.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "tokenorchestrationplaybook",
+      "title": "Enterprise AI Token Management & Orchestration Playbook",
+      "module": "frontiers_production",
+      "category": "Advanced & Frontiers",
+      "tags": [
+        "token playbook",
+        "enterprise ai playbook",
+        "docker",
+        "kubernetes",
+        "langsmith",
+        "ragas",
+        "pytest",
+        "asyncio",
+        "ainvoke",
+        "abatch",
+        "redis stack",
+        "qdrant",
+        "token governance",
+        "concurrency",
+        "nagaraj y"
+      ],
+      "aliases": [],
+      "summary": "Local Compose",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "toolcalling",
+      "title": "Function Calling Basics",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "function calling",
+        "tool calling",
+        "json schema",
+        "parallel calls",
+        "openai tools",
+        "anthropic tool use",
+        "bridge",
+        "data to agents"
+      ],
+      "aliases": [],
+      "summary": "The bridge from data pipelines to agent execution: typed function contracts both sides understand. Build a call, break a call, watch validation decide before anything executes.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "topicmodeling",
+      "title": "Topic Modeling 2026",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "topic modeling",
+        "keynmf",
+        "seeded topic modeling",
+        "turftopic",
+        "llm summarization",
+        "trend tracking",
+        "ecb speeches",
+        "lda"
+      ],
+      "aliases": [],
+      "summary": "Seed phrases condition the topic matrix, LLM summarization removes token noise, and zero-shot labeling tracks topics across a 25-year trend.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "trpo2grpo",
+      "title": "RL Training: TRPO → PPO → GRPO",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "trpo",
+        "ppo",
+        "grpo",
+        "rlhf",
+        "reward model",
+        "value model",
+        "deepseek",
+        "kl divergence",
+        "policy gradient"
+      ],
+      "aliases": [],
+      "summary": "Pretrain → SFT → RLHF. Tokens are actions, reward models score, and three algorithms balance stability vs efficiency: TRPO's hard KL, PPO's clip, GRPO's group z-scores that delete the value model.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "typedagentgate",
+      "title": "Typed Tools, Hard Bounds & Gates",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "typed tools",
+        "hard bounds",
+        "composer gate",
+        "agent governance",
+        "search box",
+        "8 tools",
+        "80-line loop",
+        "contradiction refusal",
+        "escalation architecture",
+        "graph traversal",
+        "time-valid edges"
+      ],
+      "aliases": [],
+      "summary": "Typed Tools, Hard Bounds & The Downstream Gate",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "unhobbling",
+      "title": "Unhobbling Claude 5",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "unhobbling",
+        "claude 5",
+        "capabilities",
+        "reasoning"
+      ],
+      "aliases": [],
+      "summary": "How Your Context Assembles",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "vaes",
+      "title": "Variational Autoencoders (VAEs)",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "variational autoencoders",
+        "vaes",
+        "elbo",
+        "reparameterization trick",
+        "kl divergence",
+        "latent space",
+        "generative ai"
+      ],
+      "aliases": [],
+      "summary": "The encoder predicts a distribution, the reparameterization trick keeps gradients flowing, the decoder reconstructs — ELBO balances both.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "vague",
+      "title": "Vague Questions",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "vague questions",
+        "clarification",
+        "ambiguity"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "validitylayer",
+      "title": "Validity Layer: What's Still True",
+      "module": "context_memory",
+      "category": "Context & Memory",
+      "tags": [
+        "validity layer",
+        "stale context",
+        "active stale superseded unknown",
+        "pre-failure work",
+        "baseline vs aware",
+        "bitemporal"
+      ],
+      "aliases": [],
+      "summary": "Flight $420 → $610 mid-plan: the baseline burns 2 doomed steps and misses tight budgets; the validity-aware executor checks state first and finishes. Four states, two executors, one law (PFW = closure − 1).",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "vectordbops",
+      "title": "Vector-DB Ops & Indexing",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "vector db",
+        "hnsw",
+        "ivf",
+        "pq",
+        "flat index",
+        "qdrant",
+        "milvus",
+        "pgvector",
+        "recall@k",
+        "ram sizing"
+      ],
+      "aliases": [],
+      "summary": "RAM math before index choice: vectors × dim × 4 bytes × index multiplier. HNSW by default, IVF at 1–10M, PQ past 100M — and recall@k measured on your filtered queries, never assumed.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "verifiedpipes",
+      "title": "Verified Pipelines vs Human Review",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "verified pipelines",
+        "human review",
+        "policy as code",
+        "ai code bugs",
+        "dora",
+        "review theater",
+        "octopus"
+      ],
+      "aliases": [],
+      "summary": "PRs up 98%, incidents per PR up 243%: no human audits a 40k-line agent PR they didn't reason through, and AI-reviewing-AI shares the blind spots. Policy-as-code gates verify every deployment; humans handle only…",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "vibecode",
+      "title": "Vibe-Coding Unit Economics",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "vibe coding",
+        "unit economics",
+        "ukuflow",
+        "minimum viable offer",
+        "static first"
+      ],
+      "aliases": [],
+      "summary": "Ukuflow: free to build on credits, −$48/day to run for 200 users. Overkill solution, shrinking beginner market, untested assumption — corrected by static-first pages and a minimum viable offer.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "visionlanguage",
+      "title": "Vision-Language Models (VLM)",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "vlm",
+        "vision language models",
+        "multimodal",
+        "vit",
+        "vision transformer",
+        "llava",
+        "paligemma",
+        "clip",
+        "siglip",
+        "patches",
+        "cross-modal connector",
+        "q-former",
+        "vqa",
+        "visual question answering",
+        "multimodal rag"
+      ],
+      "aliases": [],
+      "summary": "Vision-Language Models (VLMs) & Multimodal Architecture",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "vramconductor",
+      "title": "VRAM Conductor: 3 Agents, 1 GPU",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "vram",
+        "cuda",
+        "admission control",
+        "kv cache",
+        "layer streaming",
+        "llama.cpp",
+        "bare metal"
+      ],
+      "aliases": [],
+      "summary": "Three terminals, one GTX 1080, two cudaMalloc funerals — because KV cache reserves up front with no shared accounting. A 1,500-line C++ daemon (90% ledger, mutex, book-before-build, KV swap) admits all three.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "workflowloop",
+      "title": "Workflow & Loop Dispatcher",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "workflow loop",
+        "dispatcher",
+        "when to loop",
+        "when to stop",
+        "should_continue",
+        "pdf_qa_loop",
+        "iterate_with_bound",
+        "decide.py",
+        "13",
+        "drift",
+        "audit"
+      ],
+      "aliases": [],
+      "summary": "ParsedQuestion + DocumentProfile feed decide_pipeline_patterns() — one rule per activation — emitting ON/OFF flags per retrieval pattern.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "workflows",
+      "title": "Claude Workflows",
+      "module": "foundations",
+      "category": "Foundations",
+      "tags": [
+        "workflows",
+        "claude",
+        "prompt engineering",
+        "chaining"
+      ],
+      "aliases": [],
+      "summary": "Learning Ramp",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "xlstm",
+      "title": "LSTMs & xLSTMs Deep Dive",
+      "module": "data_platform",
+      "category": "Data & Platform Layers",
+      "tags": [
+        "lstm",
+        "xlstm",
+        "slstm",
+        "mlstm",
+        "exponential gating",
+        "matrix memory",
+        "hochreiter",
+        "hand calculation",
+        "recurrent neural networks"
+      ],
+      "aliases": [],
+      "summary": "Scalar memory with sigmoid gates — versus exponential gating with a normalizer plus a matrix memory with key/query/value projections.",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "zerocostmultiagent",
+      "title": "Zero-Cost Multi-Agent on Aging Hardware",
+      "module": "agents_frameworks",
+      "category": "Agents & Frameworks",
+      "tags": [
+        "multi-agent",
+        "zero-cost",
+        "aging hardware",
+        "quantized models",
+        "c++ daemons",
+        "win32",
+        "swarmforge",
+        "o.d.i.n.",
+        "lazy loading",
+        "hacker noon"
+      ],
+      "aliases": [],
+      "summary": "",
+      "related": [],
+      "kind": "topic"
+    },
+    {
+      "id": "zerorag",
+      "title": "Zero-Infra RAG",
+      "module": "rag_architecture",
+      "category": "RAG Systems",
+      "tags": [
+        "zero infra rag",
+        "no vector db",
+        "cosine knn",
+        "brute force retrieval",
+        "chunk overlap",
+        "abstain",
+        "grounded generation",
+        "right-size the store"
+      ],
+      "aliases": [],
+      "summary": "Brute force is a feature at small scale",
+      "related": [],
+      "kind": "topic"
+    }
+  ]
+}

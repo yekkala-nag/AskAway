@@ -51,7 +51,7 @@ export const UMBRELLA_TOPICS = [
     icon: "🤖",
     color: "#F0A89A",
     dark: "#C47A6A",
-    tabs: ["agt_found_hub", "agt_safety_hub", "agt_multi_hub", "agt_prod_hub", "fiveassets", "redesign", "projectprepframework", "agentplanner", "agenthitl", "agentcontrolplane", "agentlifecycle", "agenta2a", "agentsandbox", "agentevals", "handoffwatch", "verifiedpipes", "codingevals", "claudecode100", "typedagentgate", "agentpairprogramming", "vibecode", "specdriven", "agentflywheel", "beadsplanning", "swarmcoord", "launchharden", "aifoundations", "buildfirstagent", "chatbotsteps", "agentbuild8", "agentvsworkflow", "deploysecureagents", "advancedagenttopics", "agentsastools", "toolcalling", "agenttasks", "agentmemory", "cliagent", "codingagentsnonprog", "multiagent", "multiagentcoord", "modelrouting", "decision_layer", "langchain", "langgraph", "frameworkcompare", "agentdebugging", "agentscale", "modeldeploy", "aiproductbuilder", "mcpclient", "agentsdk", "loopengineering", "agenticsoftwarefactory", "finassistproject", "zerocostmultiagent", "capstone2", "functionalscars", "refactorhealth", "agentcreativity", "agentorgchart", "synasyncagent", "agentpatterns", "agentuisupply", "interviewmindset"]
+    tabs: ["agt_found_hub", "agt_safety_hub", "agt_multi_hub", "agt_prod_hub", "fiveassets", "redesign", "projectprepframework", "agentplanner", "agenthitl", "agentcontrolplane", "agentlifecycle", "agenta2a", "agentsandbox", "agentevals", "handoffwatch", "verifiedpipes", "codingevals", "claudecode100", "typedagentgate", "agentpairprogramming", "vibecode", "specdriven", "agentflywheel", "beadsplanning", "swarmcoord", "launchharden", "aifoundations", "buildfirstagent", "chatbotsteps", "agentbuild8", "agentvsworkflow", "deploysecureagents", "advancedagenttopics", "agentsastools", "toolcalling", "agenttasks", "agentmemory", "cliagent", "codingagentsnonprog", "multiagent", "multiagentcoord", "modelrouting", "decision_layer", "langchain", "langgraph", "frameworkcompare", "agentdebugging", "agentscale", "modeldeploy", "aiproductbuilder", "mcpclient", "agentsdk", "loopengineering", "fivelevelsofagents", "agenticsoftwarefactory", "finassistproject", "zerocostmultiagent", "capstone2", "functionalscars", "refactorhealth", "agentcreativity", "agentorgchart", "synasyncagent", "agentpatterns", "agentuisupply", "interviewmindset"]
   },
   {
     id: "hands_on_projects",
@@ -1142,6 +1142,14 @@ export const TABS_REGISTRY = [
     category: "Agents & Frameworks",
     icon: "∞",
     component: lazy(() => import("../loopEngineering/LoopEngineeringTab.jsx"))
+  },
+  {
+    id: "fivelevelsofagents",
+    label: "The 5 Levels of AI Agents",
+    umbrellaId: "agents_frameworks",
+    category: "Agents & Frameworks",
+    icon: "📊",
+    component: lazy(() => import("../tabs/FiveLevelsOfAgentsTab.jsx"))
   },
   {
     id: "agenticsoftwarefactory",

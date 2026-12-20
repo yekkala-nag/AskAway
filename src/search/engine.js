@@ -62,18 +62,20 @@ export function createSearchEngine(records) {
     const q = (rawQuery || '').trim();
     if (!q) return { results: [], query: q };
     const { query: luceneQuery, softQuery } = buildSearchQuery(q, lookup);
-    let hits = [];
-    try {
-      hits = mini.search(luceneQuery, searchOpts());
-    } catch {
-      hits = [];
-    }
+
     // Plain AND-ed original tokens: exact-match intent, fused in below.
     const queryTokens = new Set(
       tokenize(q).filter((t) => !STOP_WORDS.has(t))
     );
     const plainTokens = [...queryTokens].map((t) => t.replace(/([\\"()])/g, '\\$1'));
+
+    let hits = [];
     let plainHits = [];
+    try {
+      hits = mini.search(luceneQuery, searchOpts());
+    } catch {
+      hits = [];
+    }
     if (plainTokens.length) {
       try {
         plainHits = mini.search(plainTokens.join(' AND '), searchOpts());
@@ -81,7 +83,6 @@ export function createSearchEngine(records) {
         plainHits = [];
       }
     }
-    if (hits.length === 0) hits = plainHits;
 
     // Reciprocal rank fusion of synonym-expanded and plain rankings so
     // exact token matches (e.g. "rag" → 9 RAG Architectures) are not

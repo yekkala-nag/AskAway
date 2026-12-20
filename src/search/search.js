@@ -55,11 +55,12 @@ export function isReady() {
 export function ensureReady() {
   if (loadPromise) return loadPromise;
   loadPromise = (async () => {
-    const [indexMod, similarMod] = await Promise.all([
-      import('./search-index.json'),
+    // Load a compact "search-only" index first; full bodies are lazy-loaded on demand.
+    const [minimalIndexMod, similarMod] = await Promise.all([
+      import('./search-index.minimal.json'),
       import('./similar.json'),
     ]);
-    const records = indexMod.default?.records || indexMod.records || [];
+    const records = minimalIndexMod.default?.records || minimalIndexMod.records || [];
     similarMap = similarMod.default?.similar || similarMod.similar || {};
     engine = createSearchEngine(records);
     return engine;
