@@ -1159,6 +1159,14 @@ export const TABS_REGISTRY = [
     icon: "🏭",
     component: lazy(() => import("../agenticSoftwareFactory/AgenticSoftwareFactoryTab.jsx"))
   },
+  {
+    id: "performanceoptimizationpatterns",
+    label: "Performance Optimization Patterns",
+    umbrellaId: "agents_frameworks",
+    category: "Agents & Frameworks",
+    icon: "⚡",
+    component: lazy(() => import("../performance/PPerformanceOptimizationPatternsTab.jsx"))
+  },
 
   // ── Umbrella 5 — Data & Platform Layers ─────────────────────
   {
