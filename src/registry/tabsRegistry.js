@@ -1572,6 +1572,14 @@ export const TABS_REGISTRY = [
     component: lazy(() => import("../agentObservability/AgentObservabilityTab.jsx"))
   },
   {
+    id: "myreadingplan",
+    label: "My Reading Plan",
+    umbrellaId: "foundations",
+    category: "Foundations",
+    icon: "📖",
+    component: lazy(() => import("../MyReadingPlanTab.jsx"))
+  },
+  {
     id: "costtollbooth",
     label: "Token Economics: The Cost Tollbooth",
     umbrellaId: "frontiers_production",
